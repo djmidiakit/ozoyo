@@ -42,6 +42,17 @@ const studioPhotos: MediaAsset[] = [
   { src: '/images/ozoyo-studio-6059.webp', downloadSrc: '/images/ozoyo-studio-6059.jpg', alt: 'Retrato de estúdio para divulgação de OZOYO', title: 'Estúdio 10', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-10.jpg' },
 ];
 
+const promoVideos = [
+  {
+    previewSrc: '/videos/ozoyo-after-preview.mp4',
+    downloadSrc: '/videos/ozoyo-after-promocional.mp4',
+    posterSrc: '/videos/ozoyo-after-poster.jpg',
+    title: 'OZOYO After',
+    meta: 'VÍDEO VERTICAL / MP4 / 00:41',
+    fileName: 'ozoyo-after-promocional.mp4',
+  },
+];
+
 const mediaAssets: MediaAsset[] = [
   { src: '/images/logo-ozoyo.png', alt: 'Logo oficial OZOYO', title: 'Logo oficial', meta: 'LOGO / PNG', fileName: 'ozoyo-logo-oficial.png', logo: true },
   { src: '/images/ozoyo-simbolo-preto.png', alt: 'Símbolo do olho OZOYO em preto', title: 'Símbolo preto', meta: 'SÍMBOLO / PNG', fileName: 'ozoyo-simbolo-preto.png', logo: true },
@@ -554,6 +565,64 @@ function MediaCarousel({
   );
 }
 
+function VideoDownloads() {
+  return (
+    <section className="mt-16 border-t border-[#14051f]/20 pt-8" data-testid="media-videos">
+      <div className="mb-8 border-b border-[#14051f]/20 pb-7">
+        <span className="mono-label text-[#c870dc]">03 / DISPONÍVEL</span>
+        <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium leading-[.86] tracking-[-.07em]">
+          Vídeos para divulgação
+        </h2>
+        <p className="mt-5 max-w-[560px] text-sm leading-6 text-[#89788f]">
+          Assista à prévia e baixe os vídeos promocionais em alta qualidade para publicar nas redes sociais.
+        </p>
+      </div>
+
+      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {promoVideos.map((video, index) => (
+          <article key={video.downloadSrc} className="group border border-[#14051f]/20 bg-[#f7f1fb]">
+            <div className="relative aspect-[9/16] overflow-hidden bg-[#14051f]">
+              <video
+                controls
+                playsInline
+                preload="metadata"
+                poster={video.posterSrc}
+                className="h-full w-full object-cover"
+                aria-label={`Prévia do vídeo ${video.title}`}
+                data-testid={`video-promo-${index}`}
+              >
+                <source src={video.previewSrc} type="video/mp4" />
+                Seu navegador não oferece suporte à reprodução de vídeo.
+              </video>
+            </div>
+            <div className="p-5">
+              <div className="flex items-start justify-between gap-5">
+                <div>
+                  <span className="mono-label text-[#89788f]">{video.meta}</span>
+                  <h3 className="display mt-2 text-2xl font-medium tracking-[-.04em]">{video.title}</h3>
+                </div>
+                <span className="mono-label text-[#c870dc]">{String(index + 1).padStart(2, '0')}</span>
+              </div>
+              <a
+                href={video.downloadSrc}
+                download={video.fileName}
+                className="mt-5 flex items-center justify-between border-t border-[#14051f]/20 pt-4 transition-colors hover:text-[#c870dc]"
+                data-testid={`link-download-video-${index}`}
+              >
+                <span className="mono-label">BAIXAR VÍDEO</span>
+                <Download className="h-4 w-4 transition-transform group-hover:translate-y-1" />
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+      <div className="mt-3">
+        <span className="mono-label text-[#89788f]">03 / {String(promoVideos.length).padStart(2, '0')} MATERIAL</span>
+      </div>
+    </section>
+  );
+}
+
 function MediaKitPage() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -571,7 +640,7 @@ function MediaKitPage() {
               <span className="mono-label text-[#c870dc]">OZOYO / PRESS ASSETS</span>
               <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#c870dc]">.</span></h1>
               <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#89788f]">
-                Logo, retratos e imagens oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
+                Logos, fotos e vídeos oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
               </p>
             </div>
             <AppLink
@@ -597,6 +666,7 @@ function MediaKitPage() {
             title="Fotos oficiais"
             description="Deslize para conhecer e baixar os retratos e registros oficiais do OZOYO."
           />
+          <VideoDownloads />
         </div>
       </section>
       <Footer />
