@@ -34,6 +34,7 @@ const mediaAssets = [
 
 const logoAssets = mediaAssets.filter((asset) => asset.logo);
 const photoAssets = mediaAssets.filter((asset) => !asset.logo);
+type MediaAsset = (typeof mediaAssets)[number];
 
 const navItems = [
   { id: 'sobre', label: 'Sobre' },
@@ -424,9 +425,9 @@ function Booking() {
   );
 }
 
-function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; index: number }) {
+function DownloadCard({ asset, index, group }: { asset: MediaAsset; index: number; group: string }) {
   return (
-    <article className="group border border-[#14051f]/20 bg-[#f7f1fb]" data-testid={`card-media-asset-${index}`}>
+    <article className="group border border-[#14051f]/20 bg-[#f7f1fb]" data-testid={`card-media-asset-${group}-${index}`}>
       <div className="relative aspect-[.82] overflow-hidden bg-[#e8ddf0]">
         <img
           src={asset.src}
@@ -446,7 +447,7 @@ function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; i
           href={asset.src}
           download={asset.fileName}
           className="mt-5 flex items-center justify-between border-t border-[#14051f]/20 pt-4 transition-colors hover:text-[#c870dc]"
-          data-testid={`link-download-asset-${index}`}
+          data-testid={`link-download-asset-${group}-${index}`}
         >
           <span className="mono-label">BAIXAR ARQUIVO</span>
           <Download className="h-4 w-4 transition-transform group-hover:translate-y-1" />
@@ -456,7 +457,19 @@ function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; i
   );
 }
 
-function MediaCarousel() {
+function MediaCarousel({
+  assets,
+  group,
+  sectionNumber,
+  title,
+  description,
+}: {
+  assets: MediaAsset[];
+  group: string;
+  sectionNumber: string;
+  title: string;
+  description: string;
+}) {
   const carouselRef = useRef<HTMLDivElement>(null);
 
   const scrollCarousel = (direction: number) => {
@@ -466,25 +479,31 @@ function MediaCarousel() {
   };
 
   return (
-    <div className="mt-12" data-testid="media-carousel">
-      <div className="mb-5 flex items-center justify-between border-b border-[#14051f]/20 pb-4">
-        <span className="mono-label text-[#89788f]">DESLIZE PARA EXPLORAR</span>
+    <section className="mt-16 border-t border-[#14051f]/20 pt-8 first:mt-12" data-testid={`media-carousel-${group}`}>
+      <div className="mb-8 flex flex-col gap-6 border-b border-[#14051f]/20 pb-7 md:flex-row md:items-end md:justify-between">
+        <div>
+          <span className="mono-label text-[#c870dc]">{sectionNumber} / DISPONÍVEL</span>
+          <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium leading-[.86] tracking-[-.07em]">{title}</h2>
+          <p className="mt-5 max-w-[520px] text-sm leading-6 text-[#89788f]">{description}</p>
+        </div>
         <div className="flex gap-2">
           <button
             type="button"
             onClick={() => scrollCarousel(-1)}
-            className="flex h-10 w-10 items-center justify-center border border-[#14051f]/30 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
-            aria-label="Ver materiais anteriores"
-            data-testid="button-media-previous"
+            disabled={assets.length < 2}
+            className="flex h-10 w-10 items-center justify-center border border-[#14051f]/30 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb] disabled:cursor-not-allowed disabled:opacity-30"
+            aria-label={`Ver ${title.toLowerCase()} anteriores`}
+            data-testid={`button-media-previous-${group}`}
           >
             <ChevronLeft className="h-4 w-4" />
           </button>
           <button
             type="button"
             onClick={() => scrollCarousel(1)}
-            className="flex h-10 w-10 items-center justify-center border border-[#14051f]/30 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
-            aria-label="Ver próximos materiais"
-            data-testid="button-media-next"
+            disabled={assets.length < 2}
+            className="flex h-10 w-10 items-center justify-center border border-[#14051f]/30 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb] disabled:cursor-not-allowed disabled:opacity-30"
+            aria-label={`Ver próximas ${title.toLowerCase()}`}
+            data-testid={`button-media-next-${group}`}
           >
             <ChevronRight className="h-4 w-4" />
           </button>
@@ -493,19 +512,19 @@ function MediaCarousel() {
       <div
         ref={carouselRef}
         className="media-carousel flex snap-x snap-mandatory gap-5 overflow-x-auto pb-3"
-        aria-label="Carrossel de logos, retratos e fotos do OZOYO"
+        aria-label={`Carrossel de ${title.toLowerCase()} do OZOYO`}
       >
-        {mediaAssets.map((asset, index) => (
+        {assets.map((asset, index) => (
           <div key={asset.src} className="w-[84vw] shrink-0 snap-start sm:w-[52vw] lg:w-[31vw]">
-            <DownloadCard asset={asset} index={index} />
+            <DownloadCard asset={asset} index={index} group={group} />
           </div>
         ))}
       </div>
       <div className="mt-3 flex items-center justify-between">
-        <span className="mono-label text-[#89788f]">01 / {String(mediaAssets.length).padStart(2, '0')} MATERIAIS</span>
+        <span className="mono-label text-[#89788f]">{sectionNumber} / {String(assets.length).padStart(2, '0')} MATERIAIS</span>
         <span className="mono-label text-[#89788f]">ARRASTE OU USE AS SETAS</span>
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -538,7 +557,20 @@ function MediaKitPage() {
             </AppLink>
           </div>
 
-          <MediaCarousel />
+          <MediaCarousel
+            assets={logoAssets}
+            group="logos"
+            sectionNumber="01"
+            title="Logos oficiais"
+            description="Acesse o logo oficial do OZOYO para divulgação e produção de conteúdo."
+          />
+          <MediaCarousel
+            assets={photoAssets}
+            group="fotos"
+            sectionNumber="02"
+            title="Fotos oficiais"
+            description="Deslize para conhecer e baixar os retratos e registros oficiais do OZOYO."
+          />
         </div>
       </section>
       <Footer />
