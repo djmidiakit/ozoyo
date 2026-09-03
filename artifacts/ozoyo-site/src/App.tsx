@@ -244,7 +244,7 @@ function MediaKitSection() {
         <div className="grid gap-10 border-y border-[#14051f]/20 py-8 md:grid-cols-[.3fr_1fr_auto] md:items-end md:gap-12 md:py-10">
           <span className="mono-label text-[#89788f]">MATERIAIS / OZOYO</span>
           <div>
-            <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#c870dc]">.</span></h2>
+            <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium lowercase leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#c870dc]">.</span></h2>
             <p className="mt-7 max-w-[480px] text-sm leading-6 text-[#89788f]">Acesse os retratos, imagens da galeria e o logo oficial do OZOYO para divulgação.</p>
           </div>
           <AppLink
@@ -273,7 +273,7 @@ function Intro() {
         <div className="grid gap-14 lg:grid-cols-[.3fr_1fr]">
           <div className="mono-label text-[#89788f]">UMA HISTÓRIA<br />EM MOVIMENTO</div>
           <div>
-            <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium leading-[.92] tracking-[-.075em]">
+            <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium lowercase leading-[.92] tracking-[-.075em]">
               O que precisou esperar,<br /><span className="text-[#c870dc]">agora está em movimento.</span>
             </h2>
             <div className="mt-14 grid max-w-[940px] gap-x-10 gap-y-12 text-sm leading-7 text-[#c7b8cf] md:grid-cols-2">
@@ -337,7 +337,7 @@ function Sound() {
         </div>
         <div className="grid gap-14 lg:grid-cols-[.6fr_1.4fr]">
           <div>
-            <h2 className="display max-w-[400px] text-6xl font-medium leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#c870dc]">é o estúdio.</span></h2>
+            <h2 className="display max-w-[400px] text-6xl font-medium lowercase leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#c870dc]">é o estúdio.</span></h2>
             <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Seleção, produção e pesquisa sonora para atravessar a madrugada.</p>
           </div>
           <div className="divide-y divide-[#14051f]/15 border-y border-[#14051f]/15">
@@ -386,7 +386,7 @@ function ArtistNote() {
         </div>
         <div className="lg:pl-14">
             <span className="mono-label text-[#c870dc]">A PESQUISA CONTINUA</span>
-          <h2 className="display mt-7 max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#89788f]">É sobre criar espaço.</span></h2>
+          <h2 className="display mt-7 max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium lowercase leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#89788f]">É sobre criar espaço.</span></h2>
             <p className="mt-10 max-w-[500px] text-base leading-7 text-[#89788f]">Nos decks, Felipe lê o momento e alterna intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: conduzir, surpreender e deixar a música fazer o trabalho.</p>
           <div className="mt-12 border-t border-[#14051f]/15 pt-5">
             <span className="mono-label text-[#89788f]">BASEADO EM SÃO JOSÉ DOS CAMPOS / BRASIL</span>
@@ -438,7 +438,7 @@ function Booking() {
         </div>
         <div className="grid gap-14 lg:grid-cols-[1fr_.72fr] lg:items-end">
           <div>
-            <h2 className="display max-w-[900px] text-[clamp(3.5rem,9vw,9rem)] font-medium leading-[.8] tracking-[-.1em]">Vamos fazer<br />acontecer<span className="text-[#f7f1fb]">.</span></h2>
+            <h2 className="display max-w-[900px] text-[clamp(3.5rem,9vw,9rem)] font-medium lowercase leading-[.8] tracking-[-.1em]">Vamos fazer<br />acontecer<span className="text-[#f7f1fb]">.</span></h2>
             <p className="mt-12 max-w-[350px] text-sm leading-6 text-[#14051f]/70">Shows, festivais, clubs e experiências que pedem um som com identidade.</p>
           </div>
           <div className="lg:pb-1">
