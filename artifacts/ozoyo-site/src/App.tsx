@@ -135,18 +135,18 @@ function Hero() {
             <h1 className="display whitespace-nowrap text-[clamp(4.8rem,10.5vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#101114]">
               OZOYO
             </h1>
-            <p className="mono-label mt-8 text-[#d77cab]">BASS HOUSE &amp; TECHNO</p>
+            <p className="mono-label mt-8 text-[#d77cab]">INDIE DANCE &amp; TECH HOUSE</p>
           </div>
           <div className="reveal reveal-delay-2 mt-5 flex max-w-[340px] items-end justify-between gap-8">
             <p className="max-w-[235px] text-sm leading-6 text-[#75767a]">
-              Uma vida dedicada à música eletrônica.
+              Um projeto construído entre groove, movimento e personalidade.
             </p>
             <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#101114] lg:flex">
               <ArrowDown className="h-4 w-4" />
             </div>
           </div>
           <div className="mt-12 max-w-[280px] border-t border-[#101114]/35 pt-4 lg:mt-16">
-            <span className="mono-label text-[#75767a]">TAUBATÉ · BRASIL</span>
+            <span className="mono-label text-[#75767a]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
           </div>
         </div>
         <div className="relative min-h-[520px] overflow-hidden bg-[#101114] lg:min-h-0">
@@ -180,17 +180,17 @@ function Intro() {
       <div className="container-wide">
         <div className="mb-20 flex items-center justify-between border-b border-[#f7f7f4]/20 pb-4">
           <span className="mono-label text-[#d77cab]">02 / SOBRE</span>
-          <span className="mono-label text-[#75767a]">THE ARTIST</span>
+          <span className="mono-label text-[#75767a]">THE PROJECT</span>
         </div>
         <div className="grid gap-14 lg:grid-cols-[.3fr_1fr]">
-          <div className="mono-label text-[#75767a]">OZOYO É<br />MOVIMENTO</div>
+          <div className="mono-label text-[#75767a]">UMA HISTÓRIA<br />EM MOVIMENTO</div>
           <div>
             <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium leading-[.92] tracking-[-.075em]">
-              O som que acontece<br /><span className="text-[#d77cab]">entre pessoas.</span>
+              O que precisou esperar,<br /><span className="text-[#d77cab]">agora está em movimento.</span>
             </h2>
             <div className="mt-14 grid max-w-[850px] gap-8 text-sm leading-7 text-[#b7b7b5] md:grid-cols-2">
-              <p>De Taubaté para onde a noite chamar. OZOYO constrói sets que não pedem licença: hipnóticos, quentes, precisos.</p>
-              <p>Uma pesquisa contínua sobre pista, textura e presença. Cada apresentação é uma conversa diferente com o público.</p>
+              <p>OZOYO é o projeto artístico de Felipe, construído a partir de uma relação com a música que começou muito antes dos primeiros palcos.</p>
+              <p>O que começou explorando o Virtual DJ virou uma pesquisa em Indie Dance e Tech House, guiada por groove, movimento e personalidade.</p>
             </div>
           </div>
         </div>
@@ -207,7 +207,7 @@ function Marquee() {
           <div key={copy} className="flex items-center">
             <span className="display px-8 text-3xl font-medium tracking-[-.05em] md:text-5xl">OZOYO / DJ & PRODUCER</span>
             <span className="px-4 text-xl" aria-hidden="true">+</span>
-            <span className="display px-8 text-3xl font-medium tracking-[-.05em] md:text-5xl">TAUBATÉ — SÃO PAULO</span>
+            <span className="display px-8 text-3xl font-medium tracking-[-.05em] md:text-5xl">SÃO JOSÉ DOS CAMPOS — SÃO PAULO</span>
             <span className="px-4 text-xl" aria-hidden="true">+</span>
           </div>
         ))}
@@ -274,11 +274,11 @@ function ArtistNote() {
           <span className="mono-label absolute bottom-4 right-4 text-[#f7f7f4]">PORTRAIT / 02</span>
         </div>
         <div className="lg:pl-14">
-          <span className="mono-label text-[#d77cab]">UM POUCO MAIS</span>
+            <span className="mono-label text-[#d77cab]">A PESQUISA CONTINUA</span>
           <h2 className="display mt-7 max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#75767a]">É sobre criar espaço.</span></h2>
-          <p className="mt-10 max-w-[500px] text-base leading-7 text-[#75767a]">OZOYO entende a música eletrônica como matéria viva. Uma linha de baixo pode mudar o corpo de uma sala inteira. Um silêncio pode fazer o mesmo.</p>
+            <p className="mt-10 max-w-[500px] text-base leading-7 text-[#75767a]">Nos decks, Felipe lê o momento e alterna intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: conduzir, surpreender e deixar a música fazer o trabalho.</p>
           <div className="mt-12 border-t border-[#101114]/15 pt-5">
-            <span className="mono-label text-[#75767a]">BASEADO EM TAUBATÉ / BRASIL</span>
+            <span className="mono-label text-[#75767a]">BASEADO EM SÃO JOSÉ DOS CAMPOS / BRASIL</span>
           </div>
         </div>
       </div>
