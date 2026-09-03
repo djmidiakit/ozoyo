@@ -102,6 +102,13 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
             </button>
           ))}
           <AppLink
+            href={mediaKitPath}
+            className="mono-label text-[#75767a] transition-colors hover:text-[#101114]"
+            testId="link-header-media-kit"
+          >
+            Media kit <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
+          </AppLink>
+          <AppLink
             href="https://wa.me/5512981659485"
             external
             className="mono-label border border-[#101114] px-4 py-2 text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
@@ -137,6 +144,9 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
                 <ArrowDown className="h-6 w-6 -rotate-45" />
               </button>
             ))}
+            <AppLink href={mediaKitPath} className="mono-label flex items-center gap-2 pt-3" testId="link-mobile-media-kit">
+              MEDIA KIT <ArrowUpRight className="h-3 w-3" />
+            </AppLink>
             <AppLink href="https://wa.me/5512981659485" external className="mono-label pt-3" testId="link-mobile-booking">
               FALE SOBRE UM SHOW <ArrowUpRight className="ml-1 inline h-3 w-3" />
             </AppLink>
