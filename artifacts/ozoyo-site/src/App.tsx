@@ -130,10 +130,10 @@ function Hero() {
   return (
     <section className="relative min-h-[720px] bg-[#f7f7f4] pt-[72px] lg:min-h-[calc(100svh-0px)]" data-testid="section-hero">
       <div className="container-wide grid min-h-[648px] grid-cols-1 lg:min-h-[calc(100svh-72px)] lg:grid-cols-2">
-        <div className="relative flex flex-col justify-center pb-16 pt-16 lg:pb-24 lg:pl-[7%] lg:pr-[8%]">
-          <div className="reveal reveal-delay-1">
-            <img src="/images/logo-ozoyo.png" alt="OZOYO" className="mb-8 h-24 w-40 object-contain object-left" data-testid="img-hero-logo" />
-            <h1 className="display whitespace-nowrap text-[clamp(4.8rem,11.4vw,10.5rem)] font-semibold leading-[.78] tracking-[-.105em] text-[#101114]">
+        <div className="relative flex flex-col justify-center pb-16 pt-16 lg:-translate-y-10 lg:pb-24 lg:pl-[7%] lg:pr-[8%]">
+          <div className="reveal reveal-delay-1 flex w-full flex-col items-center">
+            <img src="/images/logo-ozoyo.png" alt="OZOYO" className="mb-6 h-20 w-32 object-contain" data-testid="img-hero-logo" />
+            <h1 className="display whitespace-nowrap text-[clamp(4.4rem,9vw,8.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#101114]">
               OZOYO
             </h1>
             <p className="mono-label mt-8 text-[#d77cab]">BASS HOUSE &amp; TECHNO</p>
@@ -158,7 +158,7 @@ function Hero() {
           <img
             src="/images/hero-ozoyo.png"
             alt="Retrato em preto e branco de OZOYO"
-            className="hero-image h-full w-full object-cover object-top transition-[filter] duration-700"
+            className="hero-image h-full w-full scale-[.88] object-cover object-center transition-[filter,transform] duration-700 lg:scale-[.88]"
             data-testid="img-hero-portrait"
           />
           <div className="absolute bottom-6 left-7 right-7 flex items-end justify-between text-[#f7f7f4]">
