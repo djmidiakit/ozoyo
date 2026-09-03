@@ -199,7 +199,7 @@ function Hero() {
       <div className="container-wide grid min-h-[648px] grid-cols-1 lg:min-h-[calc(100svh-72px)] lg:grid-cols-2">
         <div className="relative flex flex-col justify-center pb-16 pt-16 lg:-translate-y-16 lg:pb-24 lg:pl-[4%] lg:pr-[5%]">
           <div className="reveal reveal-delay-1 flex w-full flex-col items-start">
-            <h1 className="display self-center whitespace-nowrap text-[clamp(5.8rem,20vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#14051f] lg:self-start lg:text-[clamp(4.8rem,10.5vw,9.5rem)]">
+            <h1 className="display w-full whitespace-nowrap text-center text-[clamp(5.8rem,20vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#14051f] lg:w-auto lg:self-start lg:text-left lg:text-[clamp(4.8rem,10.5vw,9.5rem)]">
               OZOYO
             </h1>
             <p className="mono-label mt-8 text-[1.15rem] font-bold tracking-[.12em] text-[#c870dc]">INDIE DANCE &amp; TECH HOUSE</p>
