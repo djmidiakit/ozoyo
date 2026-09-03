@@ -32,6 +32,9 @@ const mediaAssets = [
   })),
 ];
 
+const logoAssets = mediaAssets.filter((asset) => asset.logo);
+const photoAssets = mediaAssets.filter((asset) => !asset.logo);
+
 const navItems = [
   { id: 'sobre', label: 'Sobre' },
   { id: 'som', label: 'Som' },
