@@ -166,22 +166,8 @@ function Hero() {
               <ArrowDown className="h-4 w-4" />
             </div>
           </div>
-          <div className="mt-12 max-w-[420px] border-t border-[#101114]/35 pt-4 lg:mt-16">
+          <div className="mt-12 max-w-[280px] border-t border-[#101114]/35 pt-4 lg:mt-16">
             <span className="mono-label text-[#75767a]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
-            <p className="mono-label mt-8 text-[#75767a]">PARA BAIXAR OS MATERIAIS, ACESSE AQUI</p>
-            <AppLink
-              href={mediaKitPath}
-              className="group mt-3 flex w-full items-center border-y border-[#101114] py-4 text-[#101114] transition-colors hover:text-[#d77cab]"
-              testId="link-hero-media-kit"
-              ariaLabel="Acessar os materiais do media kit"
-            >
-              <Download className="h-6 w-6 shrink-0 transition-transform group-hover:translate-y-1" />
-              <span className="ml-5">
-                <span className="mono-label block text-[#75767a]">MEDIA KIT / 01</span>
-                <span className="display mt-2 block text-2xl font-medium tracking-[-.05em]">Downloads</span>
-              </span>
-              <ArrowUpRight className="ml-auto h-6 w-6 shrink-0 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
-            </AppLink>
           </div>
         </div>
         <div className="relative min-h-[520px] overflow-hidden bg-[#101114] lg:min-h-0">
@@ -200,6 +186,31 @@ function Hero() {
       <div className="container-wide flex items-center justify-between border-t border-[#101114]/15 py-4">
         <span className="mono-label text-[#75767a]">A música começa aqui</span>
         <span className="mono-label text-[#75767a]">Scroll to explore ↓</span>
+      </div>
+    </section>
+  );
+}
+
+function MediaKitSection() {
+  return (
+    <section className="bg-[#ededea] py-20 md:py-28" data-testid="section-media-kit-teaser">
+      <div className="container-wide">
+        <div className="grid gap-10 border-y border-[#101114]/20 py-8 md:grid-cols-[.3fr_1fr_auto] md:items-end md:gap-12 md:py-10">
+          <span className="mono-label text-[#75767a]">MATERIAIS / OZOYO</span>
+          <div>
+            <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#d77cab]">.</span></h2>
+            <p className="mt-7 max-w-[480px] text-sm leading-6 text-[#75767a]">Acesse os retratos, imagens da galeria e o logo oficial do OZOYO para divulgação.</p>
+          </div>
+          <AppLink
+            href={mediaKitPath}
+            className="group flex w-fit items-center gap-4 border-b border-[#101114] pb-3 text-[#101114] transition-colors hover:text-[#d77cab]"
+            testId="link-media-kit-section"
+            ariaLabel="Acessar materiais do media kit"
+          >
+            <span className="mono-label">ACESSAR DOWNLOADS</span>
+            <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+          </AppLink>
+        </div>
       </div>
     </section>
   );
@@ -515,6 +526,7 @@ function Home() {
     <main className="site-shell noise" data-testid="page-home">
       <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
       <Hero />
+      <MediaKitSection />
       <Intro />
       <Marquee />
       <Sound />
