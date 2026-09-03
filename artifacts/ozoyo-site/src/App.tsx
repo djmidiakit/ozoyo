@@ -145,7 +145,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
             className="mono-label border border-[#14051f] px-4 py-2 text-[#14051f] transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
             data-testid="button-header-contato"
           >
-            Contato <ArrowDown className="ml-1 inline-block h-3 w-3 -rotate-45" />
+            Contato <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
           </button>
         </nav>
 
@@ -184,7 +184,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
               className="mono-label flex items-center gap-2 pt-3 text-left"
               data-testid="button-mobile-contato"
             >
-              CONTATO <ArrowDown className="h-3 w-3 -rotate-45" />
+              CONTATO <ArrowUpRight className="h-3 w-3" />
             </button>
           </nav>
         </div>
