@@ -56,8 +56,8 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
   };
 
   return (
-    <header className="absolute left-0 right-0 top-0 z-30">
-      <div className="container-wide flex h-[82px] items-center justify-between">
+    <header className="absolute left-0 right-0 top-0 z-30 border-b border-[#101114]/20 bg-[#f7f7f4]/90 backdrop-blur-sm">
+      <div className="container-wide flex h-[72px] items-center justify-between">
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
@@ -128,25 +128,26 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
 
 function Hero() {
   return (
-    <section className="relative min-h-[720px] bg-[#f7f7f4] pt-[82px] lg:min-h-[800px]" data-testid="section-hero">
-      <div className="container-wide grid min-h-[638px] grid-cols-1 lg:grid-cols-[.9fr_1.1fr]">
-        <div className="relative flex flex-col justify-between pb-12 pt-14 lg:py-20">
+    <section className="relative min-h-[720px] bg-[#f7f7f4] pt-[72px] lg:min-h-[calc(100svh-0px)]" data-testid="section-hero">
+      <div className="container-wide grid min-h-[648px] grid-cols-1 lg:min-h-[calc(100svh-72px)] lg:grid-cols-2">
+        <div className="relative flex flex-col justify-center pb-16 pt-16 lg:pb-24 lg:pl-[7%] lg:pr-[8%]">
           <div className="reveal reveal-delay-1">
-            <p className="mono-label mb-5 text-[#75767a]">DJ / PRODUCER</p>
-            <h1 className="display max-w-[680px] text-[clamp(5.8rem,15vw,13.5rem)] font-semibold leading-[.77] tracking-[-.1em] text-[#101114]">
-              OZO<br />YO
+            <img src="/images/logo-ozoyo.png" alt="OZOYO" className="mb-8 h-24 w-40 object-contain object-left" data-testid="img-hero-logo" />
+            <h1 className="display whitespace-nowrap text-[clamp(4.8rem,11.4vw,10.5rem)] font-semibold leading-[.78] tracking-[-.105em] text-[#101114]">
+              OZOYO
             </h1>
+            <p className="mono-label mt-8 text-[#d77cab]">BASS HOUSE &amp; TECHNO</p>
           </div>
-          <div className="reveal reveal-delay-2 flex max-w-[340px] items-end justify-between gap-8">
-            <p className="max-w-[215px] text-sm leading-6 text-[#75767a]">
-              Uma frequência própria, entre o pulso da pista e o silêncio que vem antes dela.
+          <div className="reveal reveal-delay-2 mt-5 flex max-w-[340px] items-end justify-between gap-8">
+            <p className="max-w-[235px] text-sm leading-6 text-[#75767a]">
+              Uma vida dedicada à música eletrônica.
             </p>
             <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#101114] lg:flex">
               <ArrowDown className="h-4 w-4" />
             </div>
           </div>
-          <div className="absolute bottom-4 left-0 hidden lg:block">
-            <span className="mono-label text-[#75767a]">Taubaté, BR — 2024</span>
+          <div className="mt-12 max-w-[280px] border-t border-[#101114]/35 pt-4 lg:mt-16">
+            <span className="mono-label text-[#75767a]">TAUBATÉ · BRASIL</span>
           </div>
         </div>
         <div className="relative min-h-[520px] overflow-hidden bg-[#101114] lg:min-h-0">
