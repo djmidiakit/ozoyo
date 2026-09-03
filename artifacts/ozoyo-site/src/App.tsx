@@ -10,11 +10,11 @@ import { Route, Switch, useLocation, Router as WouterRouter } from 'wouter';
 const queryClient = new QueryClient();
 
 const images = [
-  { src: '/images/gallery-leme-hero.jpeg', alt: 'OZOYO conduzindo uma pista iluminada em azul', label: '01 / AFTER HOURS' },
-  { src: '/images/gallery-leme-01.jpeg', alt: 'OZOYO no comando da cabine', label: '02 / THE ROOM' },
-  { src: '/images/gallery-leme-02.jpeg', alt: 'OZOYO entre a plateia', label: '03 / CONNECTION' },
-  { src: '/images/gallery-leme-03.jpeg', alt: 'OZOYO diante do público', label: '04 / MOVEMENT' },
-  { src: '/images/gallery-leme-04.jpeg', alt: 'OZOYO em performance', label: '05 / FREQUENCY' },
+  { src: '/images/gallery-ozoyo-01.webp', alt: 'OZOYO tocando para o público sob uma luz verde', label: '01 / AFTER HOURS' },
+  { src: '/images/gallery-ozoyo-02.webp', alt: 'OZOYO conduzindo a pista com os fones', label: '02 / THE ROOM' },
+  { src: '/images/gallery-ozoyo-03.webp', alt: 'Retrato de OZOYO durante a apresentação', label: '03 / CONNECTION' },
+  { src: '/images/gallery-ozoyo-04.webp', alt: 'OZOYO no comando da cabine entre luzes verdes', label: '04 / MOVEMENT' },
+  { src: '/images/gallery-ozoyo-05.webp', alt: 'OZOYO diante do público com os braços levantados', label: '05 / FREQUENCY' },
 ];
 
 const navItems = [
