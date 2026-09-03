@@ -131,8 +131,7 @@ function Hero() {
     <section className="relative min-h-[720px] bg-[#f7f7f4] pt-[72px] lg:min-h-[calc(100svh-0px)]" data-testid="section-hero">
       <div className="container-wide grid min-h-[648px] grid-cols-1 lg:min-h-[calc(100svh-72px)] lg:grid-cols-2">
         <div className="relative flex flex-col justify-center pb-16 pt-16 lg:-translate-y-10 lg:pb-24 lg:pl-[7%] lg:pr-[8%]">
-          <div className="reveal reveal-delay-1 flex w-full flex-col items-center">
-            <img src="/images/logo-ozoyo.png" alt="OZOYO" className="mb-6 h-20 w-32 object-contain" data-testid="img-hero-logo" />
+          <div className="reveal reveal-delay-1 flex w-full flex-col items-start">
             <h1 className="display whitespace-nowrap text-[clamp(4.4rem,9vw,8.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#101114]">
               OZOYO
             </h1>
