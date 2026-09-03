@@ -77,7 +77,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
   };
 
   return (
-    <header className="absolute left-0 right-0 top-0 z-30 border-b border-[#101114]/20 bg-[#f7f7f4]/90 backdrop-blur-sm">
+    <header className="absolute left-0 right-0 top-0 z-30 border-b border-[#14051f]/20 bg-[#f7f1fb]/90 backdrop-blur-sm">
       <div className="container-wide flex h-[72px] items-center justify-between">
         <button
           type="button"
@@ -95,7 +95,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
               key={item.id}
               type="button"
               onClick={() => scrollTo(item.id)}
-              className="mono-label text-[#75767a] transition-colors hover:text-[#101114]"
+              className="mono-label text-[#89788f] transition-colors hover:text-[#14051f]"
               data-testid={`button-nav-${item.id}`}
             >
               {item.label}
@@ -103,7 +103,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
           ))}
           <AppLink
             href={mediaKitPath}
-            className="mono-label text-[#75767a] transition-colors hover:text-[#101114]"
+            className="mono-label text-[#89788f] transition-colors hover:text-[#14051f]"
             testId="link-header-media-kit"
           >
             Media kit <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
@@ -111,7 +111,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
           <AppLink
             href="https://wa.me/5512981659485"
             external
-            className="mono-label border border-[#101114] px-4 py-2 text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
+            className="mono-label border border-[#14051f] px-4 py-2 text-[#14051f] transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
             testId="link-header-booking"
           >
             Booking <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
@@ -121,7 +121,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
         <button
           type="button"
           onClick={() => setMenuOpen(!menuOpen)}
-          className="flex h-10 w-10 items-center justify-center border border-[#101114] md:hidden"
+          className="flex h-10 w-10 items-center justify-center border border-[#14051f] md:hidden"
           aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
           aria-expanded={menuOpen}
           data-testid="button-mobile-menu"
@@ -130,7 +130,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
         </button>
       </div>
       {menuOpen && (
-        <div className="border-y border-[#101114]/15 bg-[#f7f7f4] px-8 py-8 md:hidden">
+        <div className="border-y border-[#14051f]/15 bg-[#f7f1fb] px-8 py-8 md:hidden">
           <nav className="flex flex-col gap-5" aria-label="Navegação móvel">
             {navItems.map((item, index) => (
               <button
@@ -159,43 +159,43 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
 
 function Hero() {
   return (
-    <section className="relative min-h-[720px] bg-[#f7f7f4] pt-[72px] lg:min-h-[calc(100svh-0px)]" data-testid="section-hero">
+    <section className="relative min-h-[720px] bg-[#f7f1fb] pt-[72px] lg:min-h-[calc(100svh-0px)]" data-testid="section-hero">
       <div className="container-wide grid min-h-[648px] grid-cols-1 lg:min-h-[calc(100svh-72px)] lg:grid-cols-2">
         <div className="relative flex flex-col justify-center pb-16 pt-16 lg:-translate-y-16 lg:pb-24 lg:pl-[7%] lg:pr-[8%]">
           <div className="reveal reveal-delay-1 flex w-full flex-col items-start">
-            <h1 className="display whitespace-nowrap text-[clamp(4.8rem,10.5vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#101114]">
+            <h1 className="display whitespace-nowrap text-[clamp(4.8rem,10.5vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#14051f]">
               OZOYO
             </h1>
-            <p className="mono-label mt-8 text-[1rem] tracking-[.12em] text-[#d77cab]">INDIE DANCE &amp; TECH HOUSE</p>
+            <p className="mono-label mt-8 text-[1rem] tracking-[.12em] text-[#e12bd3]">INDIE DANCE &amp; TECH HOUSE</p>
           </div>
           <div className="reveal reveal-delay-2 mt-5 flex max-w-[340px] items-end justify-between gap-8">
-            <p className="max-w-[235px] text-sm leading-6 text-[#75767a]">
+            <p className="max-w-[235px] text-sm leading-6 text-[#89788f]">
               Um projeto construído entre groove, movimento e personalidade.
             </p>
-            <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#101114] lg:flex">
+            <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#14051f] lg:flex">
               <ArrowDown className="h-4 w-4" />
             </div>
           </div>
-          <div className="mt-12 max-w-[280px] border-t border-[#101114]/35 pt-4 lg:mt-16">
-            <span className="mono-label text-[#75767a]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
+          <div className="mt-12 max-w-[280px] border-t border-[#14051f]/35 pt-4 lg:mt-16">
+            <span className="mono-label text-[#89788f]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
           </div>
         </div>
-        <div className="relative min-h-[520px] overflow-hidden bg-[#101114] lg:min-h-0">
+        <div className="relative min-h-[520px] overflow-hidden bg-[#14051f] lg:min-h-0">
           <img
             src="/images/hero-ozoyo.png"
             alt="Retrato em preto e branco de OZOYO"
             className="hero-image h-full w-full scale-[.88] object-cover object-center transition-[filter,transform] duration-700 lg:scale-[.88]"
             data-testid="img-hero-portrait"
           />
-          <div className="absolute bottom-6 left-7 right-7 flex items-end justify-between text-[#f7f7f4]">
+          <div className="absolute bottom-6 left-7 right-7 flex items-end justify-between text-[#f7f1fb]">
             <span className="mono-label">01 — PRESENÇA</span>
-            <span className="mono-label text-[#75767a]">Photo / Studio OZOYO</span>
+            <span className="mono-label text-[#89788f]">Photo / Studio OZOYO</span>
           </div>
         </div>
       </div>
-      <div className="container-wide flex items-center justify-between border-t border-[#101114]/15 py-4">
-        <span className="mono-label text-[#75767a]">A música começa aqui</span>
-        <span className="mono-label text-[#75767a]">Scroll to explore ↓</span>
+      <div className="container-wide flex items-center justify-between border-t border-[#14051f]/15 py-4">
+        <span className="mono-label text-[#89788f]">A música começa aqui</span>
+        <span className="mono-label text-[#89788f]">Scroll to explore ↓</span>
       </div>
     </section>
   );
@@ -203,17 +203,17 @@ function Hero() {
 
 function MediaKitSection() {
   return (
-    <section className="bg-[#ededea] py-20 md:py-28" data-testid="section-media-kit-teaser">
+    <section className="bg-[#eee6f4] py-20 md:py-28" data-testid="section-media-kit-teaser">
       <div className="container-wide">
-        <div className="grid gap-10 border-y border-[#101114]/20 py-8 md:grid-cols-[.3fr_1fr_auto] md:items-end md:gap-12 md:py-10">
-          <span className="mono-label text-[#75767a]">MATERIAIS / OZOYO</span>
+        <div className="grid gap-10 border-y border-[#14051f]/20 py-8 md:grid-cols-[.3fr_1fr_auto] md:items-end md:gap-12 md:py-10">
+          <span className="mono-label text-[#89788f]">MATERIAIS / OZOYO</span>
           <div>
-            <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#d77cab]">.</span></h2>
-            <p className="mt-7 max-w-[480px] text-sm leading-6 text-[#75767a]">Acesse os retratos, imagens da galeria e o logo oficial do OZOYO para divulgação.</p>
+            <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#e12bd3]">.</span></h2>
+            <p className="mt-7 max-w-[480px] text-sm leading-6 text-[#89788f]">Acesse os retratos, imagens da galeria e o logo oficial do OZOYO para divulgação.</p>
           </div>
           <AppLink
             href={mediaKitPath}
-            className="group flex w-fit items-center gap-4 border-b border-[#101114] pb-3 text-[#101114] transition-colors hover:text-[#d77cab]"
+            className="group flex w-fit items-center gap-4 border-b border-[#14051f] pb-3 text-[#14051f] transition-colors hover:text-[#e12bd3]"
             testId="link-media-kit-section"
             ariaLabel="Acessar materiais do media kit"
           >
@@ -228,19 +228,19 @@ function MediaKitSection() {
 
 function Intro() {
   return (
-    <section id="sobre" className="bg-[#101114] py-24 text-[#f7f7f4] md:py-36" data-testid="section-about-intro">
+    <section id="sobre" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-36" data-testid="section-about-intro">
       <div className="container-wide">
-        <div className="mb-20 flex items-center justify-between border-b border-[#f7f7f4]/20 pb-4">
-          <span className="mono-label text-[#d77cab]">02 / SOBRE</span>
-          <span className="mono-label text-[#75767a]">THE PROJECT</span>
+        <div className="mb-20 flex items-center justify-between border-b border-[#f7f1fb]/20 pb-4">
+          <span className="mono-label text-[#e12bd3]">02 / SOBRE</span>
+          <span className="mono-label text-[#89788f]">THE PROJECT</span>
         </div>
         <div className="grid gap-14 lg:grid-cols-[.3fr_1fr]">
-          <div className="mono-label text-[#75767a]">UMA HISTÓRIA<br />EM MOVIMENTO</div>
+          <div className="mono-label text-[#89788f]">UMA HISTÓRIA<br />EM MOVIMENTO</div>
           <div>
             <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium leading-[.92] tracking-[-.075em]">
-              O que precisou esperar,<br /><span className="text-[#d77cab]">agora está em movimento.</span>
+              O que precisou esperar,<br /><span className="text-[#e12bd3]">agora está em movimento.</span>
             </h2>
-            <div className="mt-14 grid max-w-[850px] gap-8 text-sm leading-7 text-[#b7b7b5] md:grid-cols-2">
+            <div className="mt-14 grid max-w-[850px] gap-8 text-sm leading-7 text-[#c7b8cf] md:grid-cols-2">
               <p>OZOYO é o projeto artístico de Felipe, construído a partir de uma relação com a música que começou muito antes dos primeiros palcos.</p>
               <p>O que começou explorando o Virtual DJ virou uma pesquisa em Indie Dance e Tech House, guiada por groove, movimento e personalidade.</p>
             </div>
@@ -253,7 +253,7 @@ function Intro() {
 
 function Marquee() {
   return (
-    <div className="overflow-hidden border-b border-[#101114]/10 bg-[#f0a9c8] py-5" aria-label="OZOYO DJ producer">
+    <div className="overflow-hidden border-b border-[#14051f]/10 bg-[#a82ee6] py-5" aria-label="OZOYO DJ producer">
       <div className="marquee-track flex w-max items-center">
         {[0, 1].map((copy) => (
           <div key={copy} className="flex items-center">
@@ -270,43 +270,43 @@ function Marquee() {
 
 function Sound() {
   return (
-    <section id="som" className="bg-[#ededea] py-24 md:py-32" data-testid="section-sound">
+    <section id="som" className="bg-[#eee6f4] py-24 md:py-32" data-testid="section-sound">
       <div className="container-wide">
-        <div className="mb-14 flex items-end justify-between border-b border-[#101114]/15 pb-4">
+        <div className="mb-14 flex items-end justify-between border-b border-[#14051f]/15 pb-4">
           <span className="mono-label">03 / SOM</span>
-          <span className="mono-label text-[#75767a]">LISTEN / WATCH</span>
+          <span className="mono-label text-[#89788f]">LISTEN / WATCH</span>
         </div>
         <div className="grid gap-14 lg:grid-cols-[.6fr_1.4fr]">
           <div>
-            <h2 className="display max-w-[400px] text-6xl font-medium leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#d77cab]">é o estúdio.</span></h2>
-            <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#75767a]">Seleção, produção e pesquisa sonora para atravessar a madrugada.</p>
+            <h2 className="display max-w-[400px] text-6xl font-medium leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#e12bd3]">é o estúdio.</span></h2>
+            <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Seleção, produção e pesquisa sonora para atravessar a madrugada.</p>
           </div>
-          <div className="divide-y divide-[#101114]/15 border-y border-[#101114]/15">
+          <div className="divide-y divide-[#14051f]/15 border-y border-[#14051f]/15">
             <AppLink
               href="https://soundcloud.com/ozoyo-music"
               external
-              className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f7f4]"
+              className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f1fb]"
               testId="link-soundcloud"
             >
-              <span className="flex items-center gap-5"><Music2 className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#75767a]">MIX / 01</span><span className="display text-3xl">SoundCloud</span></span></span>
+              <span className="flex items-center gap-5"><Music2 className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#89788f]">MIX / 01</span><span className="display text-3xl">SoundCloud</span></span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
             <AppLink
               href="https://www.youtube.com/@OzoyoMusic"
               external
-              className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f7f4]"
+              className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f1fb]"
               testId="link-youtube"
             >
-              <span className="flex items-center gap-5"><Play className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#75767a]">VIDEO / 01</span><span className="display text-3xl">YouTube</span></span></span>
+              <span className="flex items-center gap-5"><Play className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#89788f]">VIDEO / 01</span><span className="display text-3xl">YouTube</span></span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
             <AppLink
               href="https://www.instagram.com/ozoyomusic/"
               external
-              className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f7f4]"
+              className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f1fb]"
               testId="link-instagram"
             >
-              <span className="flex items-center gap-5"><Instagram className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#75767a]">DAILY / @OZOYOMUSIC</span><span className="display text-3xl">Instagram</span></span></span>
+              <span className="flex items-center gap-5"><Instagram className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#89788f]">DAILY / @OZOYOMUSIC</span><span className="display text-3xl">Instagram</span></span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
           </div>
@@ -318,19 +318,19 @@ function Sound() {
 
 function ArtistNote() {
   return (
-    <section className="bg-[#f7f7f4] py-24 md:py-36" data-testid="section-artist-note">
+    <section className="bg-[#f7f1fb] py-24 md:py-36" data-testid="section-artist-note">
       <div className="container-wide grid gap-12 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
         <div className="relative mx-auto w-full max-w-[520px]">
-          <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-[#d77cab]" />
+          <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-[#e12bd3]" />
           <img src="/images/about-ozoyo.webp" alt="Retrato de OZOYO durante uma apresentação" className="relative aspect-[.78] w-full object-cover" data-testid="img-about-portrait" />
-          <span className="mono-label absolute bottom-4 right-4 text-[#f7f7f4]">PORTRAIT / 02</span>
+          <span className="mono-label absolute bottom-4 right-4 text-[#f7f1fb]">PORTRAIT / 02</span>
         </div>
         <div className="lg:pl-14">
-            <span className="mono-label text-[#d77cab]">A PESQUISA CONTINUA</span>
-          <h2 className="display mt-7 max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#75767a]">É sobre criar espaço.</span></h2>
-            <p className="mt-10 max-w-[500px] text-base leading-7 text-[#75767a]">Nos decks, Felipe lê o momento e alterna intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: conduzir, surpreender e deixar a música fazer o trabalho.</p>
-          <div className="mt-12 border-t border-[#101114]/15 pt-5">
-            <span className="mono-label text-[#75767a]">BASEADO EM SÃO JOSÉ DOS CAMPOS / BRASIL</span>
+            <span className="mono-label text-[#e12bd3]">A PESQUISA CONTINUA</span>
+          <h2 className="display mt-7 max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#89788f]">É sobre criar espaço.</span></h2>
+            <p className="mt-10 max-w-[500px] text-base leading-7 text-[#89788f]">Nos decks, Felipe lê o momento e alterna intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: conduzir, surpreender e deixar a música fazer o trabalho.</p>
+          <div className="mt-12 border-t border-[#14051f]/15 pt-5">
+            <span className="mono-label text-[#89788f]">BASEADO EM SÃO JOSÉ DOS CAMPOS / BRASIL</span>
           </div>
         </div>
       </div>
@@ -340,11 +340,11 @@ function ArtistNote() {
 
 function Gallery({ onOpen }: { onOpen: (index: number) => void }) {
   return (
-    <section id="galeria" className="bg-[#101114] py-24 text-[#f7f7f4] md:py-32" data-testid="section-gallery">
+    <section id="galeria" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-32" data-testid="section-gallery">
       <div className="container-wide">
-        <div className="mb-12 flex items-end justify-between border-b border-[#f7f7f4]/20 pb-4">
-          <span className="mono-label text-[#d77cab]">04 / GALERIA</span>
-          <span className="mono-label text-[#75767a]">MOMENTS IN MOTION</span>
+        <div className="mb-12 flex items-end justify-between border-b border-[#f7f1fb]/20 pb-4">
+          <span className="mono-label text-[#e12bd3]">04 / GALERIA</span>
+          <span className="mono-label text-[#89788f]">MOMENTS IN MOTION</span>
         </div>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-12 md:gap-5">
           <button type="button" onClick={() => onOpen(0)} className="gallery-button group relative col-span-2 aspect-[1.55] overflow-hidden text-left md:col-span-7 md:row-span-2 md:aspect-auto" data-testid="button-gallery-0">
@@ -373,24 +373,24 @@ function Booking() {
   return (
     <section id="contato" className="pink-block py-24 md:py-36" data-testid="section-booking">
       <div className="container-wide">
-        <div className="mb-16 flex items-center justify-between border-b border-[#101114]/20 pb-4">
+        <div className="mb-16 flex items-center justify-between border-b border-[#14051f]/20 pb-4">
           <span className="mono-label">05 / BOOKING</span>
           <span className="mono-label">LET'S MAKE IT LOUD</span>
         </div>
         <div className="grid gap-14 lg:grid-cols-[1fr_.72fr] lg:items-end">
           <div>
-            <h2 className="display max-w-[900px] text-[clamp(3.5rem,9vw,9rem)] font-medium leading-[.8] tracking-[-.1em]">Vamos fazer<br />acontecer<span className="text-[#f7f7f4]">.</span></h2>
-            <p className="mt-12 max-w-[350px] text-sm leading-6 text-[#101114]/70">Shows, festivais, clubs e experiências que pedem um som com identidade.</p>
+            <h2 className="display max-w-[900px] text-[clamp(3.5rem,9vw,9rem)] font-medium leading-[.8] tracking-[-.1em]">Vamos fazer<br />acontecer<span className="text-[#f7f1fb]">.</span></h2>
+            <p className="mt-12 max-w-[350px] text-sm leading-6 text-[#14051f]/70">Shows, festivais, clubs e experiências que pedem um som com identidade.</p>
           </div>
           <div className="lg:pb-1">
-             <AppLink href="https://wa.me/5512981659485" external className="group flex items-center justify-between border-b border-[#101114] pb-5 text-lg" testId="link-whatsapp-booking">
+             <AppLink href="https://wa.me/5512981659485" external className="group flex items-center justify-between border-b border-[#14051f] pb-5 text-lg" testId="link-whatsapp-booking">
               <span>Fale com a produção</span><ArrowUpRight className="h-6 w-6 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
-             <p className="mono-label mt-5 text-[#101114]/60">WHATSAPP / +55 12 98165-9485</p>
-             <AppLink href="mailto:Ozoyomusic@gmail.com" external className="group mt-10 flex items-center justify-between border-b border-[#101114] pb-5 text-lg" testId="link-email-booking">
+             <p className="mono-label mt-5 text-[#14051f]/60">WHATSAPP / +55 12 98165-9485</p>
+             <AppLink href="mailto:Ozoyomusic@gmail.com" external className="group mt-10 flex items-center justify-between border-b border-[#14051f] pb-5 text-lg" testId="link-email-booking">
                <span>Ozoyomusic@gmail.com</span><ArrowUpRight className="h-6 w-6 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
              </AppLink>
-             <p className="mono-label mt-5 text-[#101114]/60">E-MAIL / OZOYOMUSIC@GMAIL.COM</p>
+             <p className="mono-label mt-5 text-[#14051f]/60">E-MAIL / OZOYOMUSIC@GMAIL.COM</p>
           </div>
         </div>
       </div>
@@ -400,8 +400,8 @@ function Booking() {
 
 function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; index: number }) {
   return (
-    <article className="group border border-[#101114]/20 bg-[#f7f7f4]" data-testid={`card-media-asset-${index}`}>
-      <div className="relative aspect-[.82] overflow-hidden bg-[#e9e9e5]">
+    <article className="group border border-[#14051f]/20 bg-[#f7f1fb]" data-testid={`card-media-asset-${index}`}>
+      <div className="relative aspect-[.82] overflow-hidden bg-[#e8ddf0]">
         <img
           src={asset.src}
           alt={asset.alt}
@@ -411,15 +411,15 @@ function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; i
       <div className="p-5">
         <div className="flex items-start justify-between gap-5">
           <div>
-            <span className="mono-label text-[#75767a]">{asset.meta}</span>
+            <span className="mono-label text-[#89788f]">{asset.meta}</span>
             <h2 className="display mt-2 text-2xl font-medium tracking-[-.04em]">{asset.title}</h2>
           </div>
-          <span className="mono-label text-[#d77cab]">{String(index + 1).padStart(2, '0')}</span>
+          <span className="mono-label text-[#e12bd3]">{String(index + 1).padStart(2, '0')}</span>
         </div>
         <a
           href={asset.src}
           download={asset.fileName}
-          className="mt-5 flex items-center justify-between border-t border-[#101114]/20 pt-4 transition-colors hover:text-[#d77cab]"
+          className="mt-5 flex items-center justify-between border-t border-[#14051f]/20 pt-4 transition-colors hover:text-[#e12bd3]"
           data-testid={`link-download-asset-${index}`}
         >
           <span className="mono-label">BAIXAR ARQUIVO</span>
@@ -438,21 +438,21 @@ function MediaKitPage() {
   }, []);
 
   return (
-    <main className="site-shell noise min-h-screen bg-[#ededea] text-[#101114]" data-testid="page-media-kit">
+    <main className="site-shell noise min-h-screen bg-[#eee6f4] text-[#14051f]" data-testid="page-media-kit">
       <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
       <section className="pb-24 pt-32 md:pb-36 md:pt-40">
         <div className="container-wide">
-          <div className="flex flex-col gap-8 border-b border-[#101114]/20 pb-12 md:flex-row md:items-end md:justify-between">
+          <div className="flex flex-col gap-8 border-b border-[#14051f]/20 pb-12 md:flex-row md:items-end md:justify-between">
             <div>
-              <span className="mono-label text-[#d77cab]">OZOYO / PRESS ASSETS</span>
-              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#d77cab]">.</span></h1>
-              <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#75767a]">
+              <span className="mono-label text-[#e12bd3]">OZOYO / PRESS ASSETS</span>
+              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#e12bd3]">.</span></h1>
+              <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#89788f]">
                 Logo, retratos e imagens oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
               </p>
             </div>
             <AppLink
               href={`${basePath || ''}/`}
-              className="mono-label flex w-fit items-center gap-3 border border-[#101114] px-5 py-4 transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
+              className="mono-label flex w-fit items-center gap-3 border border-[#14051f] px-5 py-4 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
               testId="link-media-kit-home"
             >
               <ArrowDown className="h-4 w-4 rotate-90" /> VOLTAR AO SITE
@@ -474,12 +474,12 @@ function MediaKitPage() {
 function Footer() {
   const scrollTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
   return (
-    <footer className="bg-[#101114] py-12 text-[#f7f7f4]" data-testid="section-footer">
+    <footer className="bg-[#14051f] py-12 text-[#f7f1fb]" data-testid="section-footer">
       <div className="container-wide">
-        <div className="flex flex-col gap-12 border-b border-[#f7f7f4]/20 pb-16 md:flex-row md:items-end md:justify-between">
+        <div className="flex flex-col gap-12 border-b border-[#f7f1fb]/20 pb-16 md:flex-row md:items-end md:justify-between">
           <div>
             <img src="/images/logo-ozoyo.png" alt="OZOYO" className="h-16 w-[155px] object-contain object-left invert" data-testid="img-footer-logo" />
-            <p className="mono-label mt-7 max-w-[250px] leading-5 text-[#75767a]">A música começa no corpo.<br />O resto é frequência.</p>
+            <p className="mono-label mt-7 max-w-[250px] leading-5 text-[#89788f]">A música começa no corpo.<br />O resto é frequência.</p>
           </div>
           <div className="flex gap-7">
             <AppLink href="https://www.instagram.com/ozoyomusic/" external className="underline-link mono-label" testId="link-footer-instagram">Instagram</AppLink>
@@ -488,8 +488,8 @@ function Footer() {
           </div>
         </div>
         <div className="flex flex-col justify-between gap-4 pt-6 sm:flex-row">
-          <span className="mono-label text-[#75767a]">© 2024 OZOYO / TODOS OS DIREITOS RESERVADOS</span>
-          <button type="button" onClick={scrollTop} className="mono-label flex items-center gap-2 text-[#d77cab]" data-testid="button-footer-top">Voltar ao topo <ArrowDown className="h-3 w-3 rotate-180" /></button>
+          <span className="mono-label text-[#89788f]">© 2024 OZOYO / TODOS OS DIREITOS RESERVADOS</span>
+          <button type="button" onClick={scrollTop} className="mono-label flex items-center gap-2 text-[#e12bd3]" data-testid="button-footer-top">Voltar ao topo <ArrowDown className="h-3 w-3 rotate-180" /></button>
         </div>
       </div>
     </footer>
@@ -514,16 +514,16 @@ function Lightbox({ index, onClose, onChange }: { index: number; onClose: () => 
   const image = images[index];
   return (
     <div className="lightbox-backdrop fixed inset-0 z-50 flex items-center justify-center p-5 md:p-10" role="dialog" aria-modal="true" aria-label="Visualização da galeria" data-testid="lightbox-gallery">
-      <button type="button" onClick={onClose} aria-label="Fechar galeria" className="absolute right-5 top-5 flex h-11 w-11 items-center justify-center border border-[#f7f7f4]/30 text-[#f7f7f4] transition-colors hover:bg-[#f7f7f4] hover:text-[#101114] md:right-8 md:top-8" data-testid="button-close-lightbox"><X className="h-5 w-5" /></button>
-      <button type="button" onClick={() => onChange((index - 1 + images.length) % images.length)} aria-label="Imagem anterior" className="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center text-[#f7f7f4] md:left-8" data-testid="button-lightbox-previous"><ChevronLeft className="h-7 w-7" /></button>
+      <button type="button" onClick={onClose} aria-label="Fechar galeria" className="absolute right-5 top-5 flex h-11 w-11 items-center justify-center border border-[#f7f1fb]/30 text-[#f7f1fb] transition-colors hover:bg-[#f7f1fb] hover:text-[#14051f] md:right-8 md:top-8" data-testid="button-close-lightbox"><X className="h-5 w-5" /></button>
+      <button type="button" onClick={() => onChange((index - 1 + images.length) % images.length)} aria-label="Imagem anterior" className="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center text-[#f7f1fb] md:left-8" data-testid="button-lightbox-previous"><ChevronLeft className="h-7 w-7" /></button>
       <div className="flex max-h-[90vh] max-w-[min(88vw,1000px)] flex-col items-center">
         <img src={image.src} alt={image.alt} className="max-h-[77vh] w-auto max-w-full object-contain" data-testid={`img-lightbox-${index}`} />
-        <div className="mt-5 flex w-full items-center justify-between gap-8 text-[#f7f7f4]">
+        <div className="mt-5 flex w-full items-center justify-between gap-8 text-[#f7f1fb]">
           <span className="mono-label">{image.label}</span>
-          <span className="mono-label text-[#75767a]">{index + 1} / {images.length}</span>
+          <span className="mono-label text-[#89788f]">{index + 1} / {images.length}</span>
         </div>
       </div>
-      <button type="button" onClick={() => onChange((index + 1) % images.length)} aria-label="Próxima imagem" className="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center text-[#f7f7f4] md:right-8" data-testid="button-lightbox-next"><ChevronRight className="h-7 w-7" /></button>
+      <button type="button" onClick={() => onChange((index + 1) % images.length)} aria-label="Próxima imagem" className="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center text-[#f7f1fb] md:right-8" data-testid="button-lightbox-next"><ChevronRight className="h-7 w-7" /></button>
     </div>
   );
 }
