@@ -21,6 +21,9 @@ const images = [
 
 const mediaAssets = [
   { src: '/images/logo-ozoyo.png', alt: 'Logo oficial OZOYO', title: 'Logo oficial', meta: 'LOGO / PNG', fileName: 'ozoyo-logo-oficial.png', logo: true },
+  { src: '/images/ozoyo-simbolo-preto.png', alt: 'Símbolo do olho OZOYO em preto', title: 'Símbolo preto', meta: 'SÍMBOLO / PNG', fileName: 'ozoyo-simbolo-preto.png', logo: true },
+  { src: '/images/ozoyo-simbolo-claro.png', alt: 'Símbolo do olho OZOYO em versão clara', title: 'Símbolo claro', meta: 'SÍMBOLO / PNG', fileName: 'ozoyo-simbolo-claro.png', logo: true },
+  { src: '/images/ozoyo-logo-branco-texturizado.png', alt: 'Logo OZOYO branco com acabamento texturizado', title: 'Logo branco texturizado', meta: 'LOGO / PNG', fileName: 'ozoyo-logo-branco-texturizado.png', logo: true },
   { src: '/images/hero-ozoyo.png', alt: 'Retrato principal de OZOYO', title: 'Retrato principal', meta: 'IMAGEM / PNG', fileName: 'ozoyo-retrato-principal.png' },
   { src: '/images/about-ozoyo.webp', alt: 'OZOYO durante uma apresentação', title: 'Portrait 02', meta: 'IMAGEM / WEBP', fileName: 'ozoyo-portrait-02.webp' },
   ...images.map((image, index) => ({
