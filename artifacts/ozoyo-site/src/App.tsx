@@ -79,26 +79,15 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
   return (
     <header className="absolute left-0 right-0 top-0 z-30 border-b border-[#101114]/20 bg-[#f7f7f4]/90 backdrop-blur-sm">
       <div className="container-wide flex h-[72px] items-center justify-between">
-        <div className="flex items-center gap-3">
-          <button
-            type="button"
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="group flex items-center"
-            aria-label="Voltar ao início"
-            data-testid="button-back-to-top"
-          >
-            <img src="/images/logo-ozoyo.png" alt="OZOYO" className="h-11 w-[106px] object-contain object-left" />
-          </button>
-          <AppLink
-            href={mediaKitPath}
-            className="flex h-9 items-center gap-2 border border-[#101114] px-3 text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
-            testId="link-header-media-kit"
-            ariaLabel="Abrir mídia kit e downloads"
-          >
-            <Download className="h-4 w-4" />
-            <span className="mono-label hidden sm:inline">KIT</span>
-          </AppLink>
-        </div>
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="group flex items-center"
+          aria-label="Voltar ao início"
+          data-testid="button-back-to-top"
+        >
+          <img src="/images/logo-ozoyo.png" alt="OZOYO" className="h-11 w-[106px] object-contain object-left" />
+        </button>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Navegação principal">
           {navItems.map((item) => (
@@ -148,9 +137,6 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
                 <ArrowDown className="h-6 w-6 -rotate-45" />
               </button>
             ))}
-            <AppLink href={mediaKitPath} external={false} className="mono-label flex items-center gap-2 pt-3" testId="link-mobile-media-kit">
-              <Download className="h-4 w-4" /> MEDIA KIT / DOWNLOADS
-            </AppLink>
             <AppLink href="https://wa.me/5512981659485" external className="mono-label pt-3" testId="link-mobile-booking">
               FALE SOBRE UM SHOW <ArrowUpRight className="ml-1 inline h-3 w-3" />
             </AppLink>
@@ -182,6 +168,16 @@ function Hero() {
           </div>
           <div className="mt-12 max-w-[280px] border-t border-[#101114]/35 pt-4 lg:mt-16">
             <span className="mono-label text-[#75767a]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
+            <AppLink
+              href={mediaKitPath}
+              className="group mt-6 flex w-full max-w-[360px] items-center gap-3 border border-[#101114] px-4 py-3 text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
+              testId="link-hero-media-kit"
+              ariaLabel="Acessar os materiais do media kit"
+            >
+              <Download className="h-4 w-4 shrink-0 transition-transform group-hover:translate-y-1" />
+              <span className="text-sm leading-5">Para acessar os materiais do media kit, <span className="font-semibold underline underline-offset-4">clique aqui</span></span>
+              <ArrowUpRight className="ml-auto h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+            </AppLink>
           </div>
         </div>
         <div className="relative min-h-[520px] overflow-hidden bg-[#101114] lg:min-h-0">
