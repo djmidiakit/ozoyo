@@ -135,7 +135,7 @@ function Hero() {
             <h1 className="display whitespace-nowrap text-[clamp(4.8rem,10.5vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#101114]">
               OZOYO
             </h1>
-            <p className="mono-label mt-8 text-[.8rem] tracking-[.12em] text-[#d77cab]">INDIE DANCE &amp; TECH HOUSE</p>
+            <p className="mono-label mt-8 text-[1rem] tracking-[.12em] text-[#d77cab]">INDIE DANCE &amp; TECH HOUSE</p>
           </div>
           <div className="reveal reveal-delay-2 mt-5 flex max-w-[340px] items-end justify-between gap-8">
             <p className="max-w-[235px] text-sm leading-6 text-[#75767a]">
