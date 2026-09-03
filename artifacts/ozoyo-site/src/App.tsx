@@ -161,15 +161,15 @@ function Hero() {
   return (
     <section className="relative min-h-[720px] bg-[#f7f1fb] pt-[72px] lg:min-h-[calc(100svh-0px)]" data-testid="section-hero">
       <div className="container-wide grid min-h-[648px] grid-cols-1 lg:min-h-[calc(100svh-72px)] lg:grid-cols-2">
-        <div className="relative flex flex-col justify-center pb-16 pt-16 lg:-translate-y-16 lg:pb-24 lg:pl-[7%] lg:pr-[8%]">
+        <div className="relative flex flex-col justify-center pb-16 pt-16 lg:-translate-y-16 lg:pb-24 lg:pl-[4%] lg:pr-[5%]">
           <div className="reveal reveal-delay-1 flex w-full flex-col items-start">
             <h1 className="display whitespace-nowrap text-[clamp(4.8rem,10.5vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#14051f]">
               OZOYO
             </h1>
-            <p className="mono-label mt-8 text-[1.1rem] font-bold tracking-[.12em] text-[#c870dc]">INDIE DANCE &amp; TECH HOUSE</p>
+            <p className="mono-label mt-8 text-[1.15rem] font-bold tracking-[.12em] text-[#c870dc]">INDIE DANCE &amp; TECH HOUSE</p>
           </div>
-          <div className="reveal reveal-delay-2 mt-5 flex max-w-[340px] items-end justify-between gap-8">
-            <p className="max-w-[235px] text-base leading-7 text-[#89788f]">
+          <div className="reveal reveal-delay-2 mt-5 flex max-w-[380px] items-end justify-between gap-6">
+            <p className="max-w-[290px] text-[1.05rem] leading-7 text-[#89788f]">
               Um projeto construído entre groove, movimento e personalidade.
             </p>
             <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#14051f] lg:flex">
