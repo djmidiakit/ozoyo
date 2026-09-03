@@ -252,21 +252,23 @@ function Intro() {
                 <p>Hoje, o projeto pesquisa principalmente o Indie Dance e o Tech House, dois universos guiados por <span className="text-[#c870dc]">groove, movimento e personalidade</span>.</p>
               </div>
             </div>
-            <div className="mt-14 grid max-w-[940px] gap-8 border-t border-[#f7f1fb]/20 pt-8 md:grid-cols-[.34fr_1fr] md:gap-12">
-              <span className="mono-label text-[#89788f]">A IDENTIDADE<br />NA PISTA</span>
-              <div className="space-y-7 text-sm leading-7 text-[#c7b8cf]">
-                <p>A seleção não parte apenas de gênero ou tendência. OZOYO procura músicas capazes de provocar alguma coisa — um baixo que muda o corpo, um elemento inesperado, uma atmosfera que cria tensão ou aquele detalhe que faz uma faixa permanecer na memória depois da pista.</p>
-                <p>Nos decks, essa pesquisa ganha forma. Seus sets alternam intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: entender quando conduzir, quando surpreender e quando deixar a música fazer o trabalho.</p>
-              </div>
-            </div>
-            <blockquote className="mt-14 max-w-[760px] border-l-2 border-[#c870dc] pl-6 md:pl-8">
-              <p className="display text-[clamp(1.8rem,3.5vw,3.5rem)] leading-[.95] tracking-[-.06em]">
-                O que antes era curiosidade virou escolha.<br />
-                <span className="text-[#c870dc]">O que precisou esperar, agora está em movimento.</span>
-              </p>
-            </blockquote>
           </div>
         </div>
+        <div className="mt-14 grid gap-8 border-t border-[#f7f1fb]/20 pt-8 lg:grid-cols-[.3fr_1fr] lg:gap-14">
+          <span className="mono-label text-[#89788f]">A IDENTIDADE<br />NA PISTA</span>
+          <div className="max-w-[940px] space-y-7 text-sm leading-7 text-[#c7b8cf]">
+            <p>A seleção não parte apenas de gênero ou tendência. OZOYO procura músicas capazes de provocar alguma coisa — um baixo que muda o corpo, um elemento inesperado, uma atmosfera que cria tensão ou aquele detalhe que faz uma faixa permanecer na memória depois da pista.</p>
+            <p>Nos decks, essa pesquisa ganha forma. Seus sets alternam intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: entender quando conduzir, quando surpreender e quando deixar a música fazer o trabalho.</p>
+          </div>
+        </div>
+        <blockquote className="mt-14 grid gap-8 lg:grid-cols-[.3fr_1fr] lg:gap-14">
+          <div className="border-l-2 border-[#c870dc] pl-6 md:pl-8 lg:col-start-2">
+            <p className="display text-[clamp(1.8rem,3.5vw,3.5rem)] leading-[.95] tracking-[-.06em]">
+              O que antes era curiosidade virou escolha.<br />
+              <span className="text-[#c870dc]">O que precisou esperar, agora está em movimento.</span>
+            </p>
+          </div>
+        </blockquote>
       </div>
     </section>
   );
