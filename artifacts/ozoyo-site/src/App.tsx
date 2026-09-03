@@ -475,7 +475,9 @@ function MediaCarousel({
   const scrollCarousel = (direction: number) => {
     const carousel = carouselRef.current;
     if (!carousel) return;
-    carousel.scrollBy({ left: direction * carousel.clientWidth * 0.86, behavior: 'smooth' });
+    const firstSlide = carousel.firstElementChild as HTMLElement | null;
+    const slideWidth = firstSlide?.offsetWidth ?? carousel.clientWidth * 0.86;
+    carousel.scrollBy({ left: direction * (slideWidth + 20), behavior: 'smooth' });
   };
 
   return (
@@ -515,7 +517,14 @@ function MediaCarousel({
         aria-label={`Carrossel de ${title.toLowerCase()} do OZOYO`}
       >
         {assets.map((asset, index) => (
-          <div key={asset.src} className="w-[84vw] shrink-0 snap-start sm:w-[52vw] lg:w-[31vw]">
+          <div
+            key={asset.src}
+            className={`shrink-0 snap-start ${
+              group === 'fotos'
+                ? 'w-[84vw] sm:w-[70vw] lg:w-[44vw]'
+                : 'w-[84vw] sm:w-[52vw] lg:w-[31vw]'
+            }`}
+          >
             <DownloadCard asset={asset} index={index} group={group} />
           </div>
         ))}
