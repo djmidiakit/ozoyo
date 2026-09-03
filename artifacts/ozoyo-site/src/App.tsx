@@ -227,7 +227,7 @@ function Sound() {
           </div>
           <div className="divide-y divide-[#101114]/15 border-y border-[#101114]/15">
             <AppLink
-              href="https://soundcloud.com/lememusicbr"
+              href="https://soundcloud.com/ozoyo-music"
               external
               className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f7f4]"
               testId="link-soundcloud"
@@ -236,7 +236,7 @@ function Sound() {
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
             <AppLink
-              href="https://www.youtube.com/watch?v=xI06hT07Smk"
+              href="https://www.youtube.com/@OzoyoMusic"
               external
               className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f7f4]"
               testId="link-youtube"
@@ -245,7 +245,7 @@ function Sound() {
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
             <AppLink
-              href="https://www.instagram.com/lememusicbr/"
+              href="https://www.instagram.com/ozoyomusic/"
               external
               className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f7f4]"
               testId="link-instagram"
@@ -360,9 +360,9 @@ function Footer() {
             <p className="mono-label mt-7 max-w-[250px] leading-5 text-[#75767a]">A música começa no corpo.<br />O resto é frequência.</p>
           </div>
           <div className="flex gap-7">
-            <AppLink href="https://www.instagram.com/lememusicbr/" external className="underline-link mono-label" testId="link-footer-instagram">Instagram</AppLink>
-            <AppLink href="https://soundcloud.com/lememusicbr" external className="underline-link mono-label" testId="link-footer-soundcloud">SoundCloud</AppLink>
-            <AppLink href="https://www.youtube.com/watch?v=xI06hT07Smk" external className="underline-link mono-label" testId="link-footer-youtube">YouTube</AppLink>
+            <AppLink href="https://www.instagram.com/ozoyomusic/" external className="underline-link mono-label" testId="link-footer-instagram">Instagram</AppLink>
+            <AppLink href="https://soundcloud.com/ozoyo-music" external className="underline-link mono-label" testId="link-footer-soundcloud">SoundCloud</AppLink>
+            <AppLink href="https://www.youtube.com/@OzoyoMusic" external className="underline-link mono-label" testId="link-footer-youtube">YouTube</AppLink>
           </div>
         </div>
         <div className="flex flex-col justify-between gap-4 pt-6 sm:flex-row">
