@@ -250,7 +250,7 @@ function Sound() {
               className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f7f4]"
               testId="link-instagram"
             >
-              <span className="flex items-center gap-5"><Instagram className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#75767a]">DAILY / @LEMEMUSICBR</span><span className="display text-3xl">Instagram</span></span></span>
+              <span className="flex items-center gap-5"><Instagram className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#75767a]">DAILY / @OZOYOMUSIC</span><span className="display text-3xl">Instagram</span></span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
           </div>
