@@ -166,7 +166,7 @@ function Hero() {
             <h1 className="display whitespace-nowrap text-[clamp(4.8rem,10.5vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#14051f]">
               OZOYO
             </h1>
-            <p className="mono-label mt-8 text-[1rem] tracking-[.12em] text-[#ba2cda]">INDIE DANCE &amp; TECH HOUSE</p>
+            <p className="mono-label mt-8 text-[1rem] tracking-[.12em] text-[#c870dc]">INDIE DANCE &amp; TECH HOUSE</p>
           </div>
           <div className="reveal reveal-delay-2 mt-5 flex max-w-[340px] items-end justify-between gap-8">
             <p className="max-w-[235px] text-sm leading-6 text-[#89788f]">
@@ -208,12 +208,12 @@ function MediaKitSection() {
         <div className="grid gap-10 border-y border-[#14051f]/20 py-8 md:grid-cols-[.3fr_1fr_auto] md:items-end md:gap-12 md:py-10">
           <span className="mono-label text-[#89788f]">MATERIAIS / OZOYO</span>
           <div>
-            <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#ba2cda]">.</span></h2>
+            <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#c870dc]">.</span></h2>
             <p className="mt-7 max-w-[480px] text-sm leading-6 text-[#89788f]">Acesse os retratos, imagens da galeria e o logo oficial do OZOYO para divulgação.</p>
           </div>
           <AppLink
             href={mediaKitPath}
-            className="group flex w-fit items-center gap-4 border-b border-[#14051f] pb-3 text-[#14051f] transition-colors hover:text-[#ba2cda]"
+            className="group flex w-fit items-center gap-4 border-b border-[#14051f] pb-3 text-[#14051f] transition-colors hover:text-[#c870dc]"
             testId="link-media-kit-section"
             ariaLabel="Acessar materiais do media kit"
           >
@@ -231,14 +231,14 @@ function Intro() {
     <section id="sobre" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-36" data-testid="section-about-intro">
       <div className="container-wide">
         <div className="mb-20 flex items-center justify-between border-b border-[#f7f1fb]/20 pb-4">
-          <span className="mono-label text-[#ba2cda]">02 / SOBRE</span>
+          <span className="mono-label text-[#c870dc]">02 / SOBRE</span>
           <span className="mono-label text-[#89788f]">THE PROJECT</span>
         </div>
         <div className="grid gap-14 lg:grid-cols-[.3fr_1fr]">
           <div className="mono-label text-[#89788f]">UMA HISTÓRIA<br />EM MOVIMENTO</div>
           <div>
             <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium leading-[.92] tracking-[-.075em]">
-              O que precisou esperar,<br /><span className="text-[#ba2cda]">agora está em movimento.</span>
+              O que precisou esperar,<br /><span className="text-[#c870dc]">agora está em movimento.</span>
             </h2>
             <div className="mt-14 grid max-w-[850px] gap-8 text-sm leading-7 text-[#c7b8cf] md:grid-cols-2">
               <p>OZOYO é o projeto artístico de Felipe, construído a partir de uma relação com a música que começou muito antes dos primeiros palcos.</p>
@@ -253,7 +253,7 @@ function Intro() {
 
 function Marquee() {
   return (
-    <div className="overflow-hidden border-b border-[#14051f]/10 bg-[#ba2cda] py-5" aria-label="OZOYO DJ producer">
+    <div className="overflow-hidden border-b border-[#14051f]/10 bg-[#c870dc] py-5" aria-label="OZOYO DJ producer">
       <div className="marquee-track flex w-max items-center">
         {[0, 1].map((copy) => (
           <div key={copy} className="flex items-center">
@@ -278,7 +278,7 @@ function Sound() {
         </div>
         <div className="grid gap-14 lg:grid-cols-[.6fr_1.4fr]">
           <div>
-            <h2 className="display max-w-[400px] text-6xl font-medium leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#ba2cda]">é o estúdio.</span></h2>
+            <h2 className="display max-w-[400px] text-6xl font-medium leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#c870dc]">é o estúdio.</span></h2>
             <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Seleção, produção e pesquisa sonora para atravessar a madrugada.</p>
           </div>
           <div className="divide-y divide-[#14051f]/15 border-y border-[#14051f]/15">
@@ -321,12 +321,12 @@ function ArtistNote() {
     <section className="bg-[#f7f1fb] py-24 md:py-36" data-testid="section-artist-note">
       <div className="container-wide grid gap-12 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
         <div className="relative mx-auto w-full max-w-[520px]">
-          <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-[#ba2cda]" />
+          <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-[#c870dc]" />
           <img src="/images/about-ozoyo.webp" alt="Retrato de OZOYO durante uma apresentação" className="relative aspect-[.78] w-full object-cover" data-testid="img-about-portrait" />
           <span className="mono-label absolute bottom-4 right-4 text-[#f7f1fb]">PORTRAIT / 02</span>
         </div>
         <div className="lg:pl-14">
-            <span className="mono-label text-[#ba2cda]">A PESQUISA CONTINUA</span>
+            <span className="mono-label text-[#c870dc]">A PESQUISA CONTINUA</span>
           <h2 className="display mt-7 max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#89788f]">É sobre criar espaço.</span></h2>
             <p className="mt-10 max-w-[500px] text-base leading-7 text-[#89788f]">Nos decks, Felipe lê o momento e alterna intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: conduzir, surpreender e deixar a música fazer o trabalho.</p>
           <div className="mt-12 border-t border-[#14051f]/15 pt-5">
@@ -343,7 +343,7 @@ function Gallery({ onOpen }: { onOpen: (index: number) => void }) {
     <section id="galeria" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-32" data-testid="section-gallery">
       <div className="container-wide">
         <div className="mb-12 flex items-end justify-between border-b border-[#f7f1fb]/20 pb-4">
-          <span className="mono-label text-[#ba2cda]">04 / GALERIA</span>
+          <span className="mono-label text-[#c870dc]">04 / GALERIA</span>
           <span className="mono-label text-[#89788f]">MOMENTS IN MOTION</span>
         </div>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-12 md:gap-5">
@@ -414,12 +414,12 @@ function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; i
             <span className="mono-label text-[#89788f]">{asset.meta}</span>
             <h2 className="display mt-2 text-2xl font-medium tracking-[-.04em]">{asset.title}</h2>
           </div>
-          <span className="mono-label text-[#ba2cda]">{String(index + 1).padStart(2, '0')}</span>
+          <span className="mono-label text-[#c870dc]">{String(index + 1).padStart(2, '0')}</span>
         </div>
         <a
           href={asset.src}
           download={asset.fileName}
-          className="mt-5 flex items-center justify-between border-t border-[#14051f]/20 pt-4 transition-colors hover:text-[#ba2cda]"
+          className="mt-5 flex items-center justify-between border-t border-[#14051f]/20 pt-4 transition-colors hover:text-[#c870dc]"
           data-testid={`link-download-asset-${index}`}
         >
           <span className="mono-label">BAIXAR ARQUIVO</span>
@@ -444,8 +444,8 @@ function MediaKitPage() {
         <div className="container-wide">
           <div className="flex flex-col gap-8 border-b border-[#14051f]/20 pb-12 md:flex-row md:items-end md:justify-between">
             <div>
-              <span className="mono-label text-[#ba2cda]">OZOYO / PRESS ASSETS</span>
-              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#ba2cda]">.</span></h1>
+              <span className="mono-label text-[#c870dc]">OZOYO / PRESS ASSETS</span>
+              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#c870dc]">.</span></h1>
               <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#89788f]">
                 Logo, retratos e imagens oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
               </p>
@@ -489,7 +489,7 @@ function Footer() {
         </div>
         <div className="flex flex-col justify-between gap-4 pt-6 sm:flex-row">
           <span className="mono-label text-[#89788f]">© 2024 OZOYO / TODOS OS DIREITOS RESERVADOS</span>
-          <button type="button" onClick={scrollTop} className="mono-label flex items-center gap-2 text-[#ba2cda]" data-testid="button-footer-top">Voltar ao topo <ArrowDown className="h-3 w-3 rotate-180" /></button>
+          <button type="button" onClick={scrollTop} className="mono-label flex items-center gap-2 text-[#c870dc]" data-testid="button-footer-top">Voltar ao topo <ArrowDown className="h-3 w-3 rotate-180" /></button>
         </div>
       </div>
     </footer>

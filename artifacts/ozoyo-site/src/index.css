@@ -40,7 +40,7 @@
   --foreground: 272 72% 7%;
   --border: 280 18% 86%;
   --input: 280 18% 86%;
-  --ring: 289 70% 51%;
+  --ring: 289 61% 65%;
   --card: 280 28% 93%;
   --card-foreground: 272 72% 7%;
   --card-border: 280 18% 86%;
@@ -53,7 +53,7 @@
   --secondary-foreground: 272 72% 7%;
   --muted: 280 20% 91%;
   --muted-foreground: 279 10% 52%;
-  --accent: 289 70% 51%;
+  --accent: 289 61% 65%;
   --accent-foreground: 272 72% 7%;
   --destructive: 0 58% 45%;
   --destructive-foreground: 280 39% 96%;
@@ -62,9 +62,9 @@
   --sidebar-border: 280 18% 86%;
   --sidebar-primary: 272 72% 7%;
   --sidebar-primary-foreground: 280 39% 96%;
-  --sidebar-accent: 289 70% 51%;
+  --sidebar-accent: 289 61% 65%;
   --sidebar-accent-foreground: 272 72% 7%;
-  --sidebar-ring: 289 70% 51%;
+  --sidebar-ring: 289 61% 65%;
   --app-font-sans: 'Manrope', sans-serif;
   --app-font-mono: 'DM Mono', monospace;
   --radius: 0.15rem;
@@ -91,7 +91,7 @@
   --secondary-foreground: 280 39% 96%;
   --muted: 280 28% 18%;
   --muted-foreground: 280 12% 68%;
-  --accent: 289 70% 51%;
+  --accent: 289 61% 65%;
   --accent-foreground: 272 72% 7%;
   --destructive: 0 58% 56%;
   --destructive-foreground: 280 39% 96%;
@@ -100,9 +100,9 @@
   --sidebar-border: 280 28% 18%;
   --sidebar-primary: 280 39% 96%;
   --sidebar-primary-foreground: 272 72% 7%;
-  --sidebar-accent: 289 70% 51%;
+  --sidebar-accent: 289 61% 65%;
   --sidebar-accent-foreground: 272 72% 7%;
-  --sidebar-ring: 289 70% 51%;
+  --sidebar-ring: 289 61% 65%;
 }
 
 @layer base {
@@ -110,7 +110,7 @@
   html { scroll-behavior: smooth; }
   body { @apply font-sans antialiased bg-background text-foreground; margin: 0; }
   button, a { -webkit-tap-highlight-color: transparent; }
-  ::selection { background: #ba2cda; color: #14051f; }
+  ::selection { background: #c870dc; color: #14051f; }
 }
 
 .site-shell { overflow: clip; }
@@ -138,7 +138,7 @@
 .underline-link { position: relative; }
 .underline-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: -.35rem; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform .35s ease; }
 .underline-link:hover::after, .underline-link:focus-visible::after { transform: scaleX(1); transform-origin: left; }
-.pink-block { background: linear-gradient(135deg, #ba2cda 0%, #862bd8 100%); }
+.pink-block { background: linear-gradient(135deg, #c870dc 0%, #9c67d8 100%); }
 .hero-image { filter: grayscale(1) contrast(1.08); }
 .hero-image:hover { filter: grayscale(.72) contrast(1.04); }
 .lightbox-backdrop { background: rgba(20,5,31,.94); backdrop-filter: blur(12px); }
