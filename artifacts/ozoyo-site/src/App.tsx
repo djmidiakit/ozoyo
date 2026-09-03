@@ -93,7 +93,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
           aria-label="Voltar ao início"
           data-testid="button-back-to-top"
         >
-          <img src="/images/logo-ozoyo.png" alt="OZOYO" className="h-11 w-[106px] object-contain object-left" />
+          <img src="/images/ozoyo-simbolo-preto.png" alt="Símbolo OZOYO" className="h-11 w-11 object-contain" />
         </button>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Navegação principal">
@@ -597,7 +597,7 @@ function Footer() {
       <div className="container-wide">
         <div className="flex flex-col gap-12 border-b border-[#f7f1fb]/20 pb-16 md:flex-row md:items-end md:justify-between">
           <div>
-            <img src="/images/logo-ozoyo.png" alt="OZOYO" className="h-16 w-[155px] object-contain object-left invert" data-testid="img-footer-logo" />
+            <img src="/images/ozoyo-simbolo-preto.png" alt="Símbolo OZOYO" className="h-16 w-16 object-contain invert" data-testid="img-footer-logo" />
             <p className="mono-label mt-7 max-w-[250px] leading-5 text-[#89788f]">A música começa no corpo.<br />O resto é frequência.</p>
           </div>
           <div className="flex gap-7">
