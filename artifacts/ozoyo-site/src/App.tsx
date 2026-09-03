@@ -19,6 +19,19 @@ const images = [
   { src: '/images/gallery-ozoyo-05.webp', alt: 'OZOYO diante do público com os braços levantados', label: '05 / FREQUENCY' },
 ];
 
+const mediaAssets = [
+  { src: '/images/logo-ozoyo.png', alt: 'Logo oficial OZOYO', title: 'Logo oficial', meta: 'LOGO / PNG', fileName: 'ozoyo-logo-oficial.png', logo: true },
+  { src: '/images/hero-ozoyo.png', alt: 'Retrato principal de OZOYO', title: 'Retrato principal', meta: 'IMAGEM / PNG', fileName: 'ozoyo-retrato-principal.png' },
+  { src: '/images/about-ozoyo.webp', alt: 'OZOYO durante uma apresentação', title: 'Portrait 02', meta: 'IMAGEM / WEBP', fileName: 'ozoyo-portrait-02.webp' },
+  ...images.map((image, index) => ({
+    src: image.src,
+    alt: image.alt,
+    title: `Galeria ${String(index + 1).padStart(2, '0')}`,
+    meta: 'IMAGEM / WEBP',
+    fileName: `ozoyo-galeria-${String(index + 1).padStart(2, '0')}.webp`,
+  })),
+];
+
 const navItems = [
   { id: 'sobre', label: 'Sobre' },
   { id: 'som', label: 'Som' },
@@ -66,15 +79,26 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
   return (
     <header className="absolute left-0 right-0 top-0 z-30 border-b border-[#101114]/20 bg-[#f7f7f4]/90 backdrop-blur-sm">
       <div className="container-wide flex h-[72px] items-center justify-between">
-        <button
-          type="button"
-          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="group flex items-center"
-          aria-label="Voltar ao início"
-          data-testid="button-back-to-top"
-        >
-          <img src="/images/logo-ozoyo.png" alt="OZOYO" className="h-11 w-[106px] object-contain object-left" />
-        </button>
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+            className="group flex items-center"
+            aria-label="Voltar ao início"
+            data-testid="button-back-to-top"
+          >
+            <img src="/images/logo-ozoyo.png" alt="OZOYO" className="h-11 w-[106px] object-contain object-left" />
+          </button>
+          <AppLink
+            href={mediaKitPath}
+            className="flex h-9 items-center gap-2 border border-[#101114] px-3 text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
+            testId="link-header-media-kit"
+            ariaLabel="Abrir mídia kit e downloads"
+          >
+            <Download className="h-4 w-4" />
+            <span className="mono-label hidden sm:inline">KIT</span>
+          </AppLink>
+        </div>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Navegação principal">
           {navItems.map((item) => (
@@ -88,14 +112,6 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
               {item.label}
             </button>
           ))}
-          <AppLink
-            href={mediaKitPath}
-            className="flex h-9 w-9 items-center justify-center border border-[#101114] text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
-            testId="link-header-media-kit"
-            ariaLabel="Abrir mídia kit"
-          >
-            <Download className="h-4 w-4" />
-          </AppLink>
           <AppLink
             href="https://wa.me/5512981659485"
             external
@@ -361,20 +377,76 @@ function Booking() {
   );
 }
 
-function MediaKit() {
+function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; index: number }) {
   return (
-    <section className="bg-[#ededea] py-20 md:py-28" data-testid="section-media-kit">
-      <div className="container-wide flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
-        <div>
-          <span className="mono-label text-[#75767a]">MATERIAIS</span>
-          <h2 className="display mt-4 text-4xl font-medium tracking-[-.06em] md:text-6xl">Media kit / OZOYO</h2>
-        </div>
-        <button type="button" className="group flex w-full items-center justify-between border border-[#101114] px-5 py-4 text-left transition-colors hover:bg-[#101114] hover:text-[#f7f7f4] md:w-auto md:min-w-[280px]" onClick={() => window.alert('Media kit disponível em breve.')} data-testid="button-download-media-kit">
-          <span className="mono-label">DOWNLOAD PDF</span>
-          <Download className="h-4 w-4 transition-transform group-hover:translate-y-1" />
-        </button>
+    <article className="group border border-[#101114]/20 bg-[#f7f7f4]" data-testid={`card-media-asset-${index}`}>
+      <div className="relative aspect-[.82] overflow-hidden bg-[#e9e9e5]">
+        <img
+          src={asset.src}
+          alt={asset.alt}
+          className={asset.logo ? 'h-full w-full object-contain p-12 md:p-20' : 'h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]'}
+        />
       </div>
-    </section>
+      <div className="p-5">
+        <div className="flex items-start justify-between gap-5">
+          <div>
+            <span className="mono-label text-[#75767a]">{asset.meta}</span>
+            <h2 className="display mt-2 text-2xl font-medium tracking-[-.04em]">{asset.title}</h2>
+          </div>
+          <span className="mono-label text-[#d77cab]">{String(index + 1).padStart(2, '0')}</span>
+        </div>
+        <a
+          href={asset.src}
+          download={asset.fileName}
+          className="mt-5 flex items-center justify-between border-t border-[#101114]/20 pt-4 transition-colors hover:text-[#d77cab]"
+          data-testid={`link-download-asset-${index}`}
+        >
+          <span className="mono-label">BAIXAR ARQUIVO</span>
+          <Download className="h-4 w-4 transition-transform group-hover:translate-y-1" />
+        </a>
+      </div>
+    </article>
+  );
+}
+
+function MediaKitPage() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  return (
+    <main className="site-shell noise min-h-screen bg-[#ededea] text-[#101114]" data-testid="page-media-kit">
+      <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
+      <section className="pb-24 pt-32 md:pb-36 md:pt-40">
+        <div className="container-wide">
+          <div className="flex flex-col gap-8 border-b border-[#101114]/20 pb-12 md:flex-row md:items-end md:justify-between">
+            <div>
+              <span className="mono-label text-[#d77cab]">OZOYO / PRESS ASSETS</span>
+              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#d77cab]">.</span></h1>
+              <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#75767a]">
+                Logo, retratos e imagens oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
+              </p>
+            </div>
+            <AppLink
+              href={`${basePath || ''}/`}
+              className="mono-label flex w-fit items-center gap-3 border border-[#101114] px-5 py-4 transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
+              testId="link-media-kit-home"
+            >
+              <ArrowDown className="h-4 w-4 rotate-90" /> VOLTAR AO SITE
+            </AppLink>
+          </div>
+
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {mediaAssets.map((asset, index) => (
+              <DownloadCard key={asset.src} asset={asset} index={index} />
+            ))}
+          </div>
+        </div>
+      </section>
+      <Footer />
+    </main>
   );
 }
 
@@ -449,7 +521,6 @@ function Home() {
       <ArtistNote />
       <Gallery onOpen={setLightboxIndex} />
       <Booking />
-      <MediaKit />
       <Footer />
       {lightboxIndex !== null && <Lightbox index={lightboxIndex} onClose={closeLightbox} onChange={setLightboxIndex} />}
     </main>
@@ -460,6 +531,7 @@ function Router() {
   return (
     <RoutedErrorBoundary>
       <Switch>
+        <Route path="/media-kit" component={MediaKitPage} />
         <Route path="/" component={Home} />
         <Route component={NotFound} />
       </Switch>
