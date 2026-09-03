@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, Download, Instagram, Menu, Music2, Play, X, Youtube } from 'lucide-react';
 import { ErrorBoundary } from '@/components/error-boundary';
@@ -453,6 +453,59 @@ function DownloadCard({ asset, index }: { asset: (typeof mediaAssets)[number]; i
   );
 }
 
+function MediaCarousel() {
+  const carouselRef = useRef<HTMLDivElement>(null);
+
+  const scrollCarousel = (direction: number) => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
+    carousel.scrollBy({ left: direction * carousel.clientWidth * 0.86, behavior: 'smooth' });
+  };
+
+  return (
+    <div className="mt-12" data-testid="media-carousel">
+      <div className="mb-5 flex items-center justify-between border-b border-[#14051f]/20 pb-4">
+        <span className="mono-label text-[#89788f]">DESLIZE PARA EXPLORAR</span>
+        <div className="flex gap-2">
+          <button
+            type="button"
+            onClick={() => scrollCarousel(-1)}
+            className="flex h-10 w-10 items-center justify-center border border-[#14051f]/30 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
+            aria-label="Ver materiais anteriores"
+            data-testid="button-media-previous"
+          >
+            <ChevronLeft className="h-4 w-4" />
+          </button>
+          <button
+            type="button"
+            onClick={() => scrollCarousel(1)}
+            className="flex h-10 w-10 items-center justify-center border border-[#14051f]/30 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
+            aria-label="Ver próximos materiais"
+            data-testid="button-media-next"
+          >
+            <ChevronRight className="h-4 w-4" />
+          </button>
+        </div>
+      </div>
+      <div
+        ref={carouselRef}
+        className="media-carousel flex snap-x snap-mandatory gap-5 overflow-x-auto pb-3"
+        aria-label="Carrossel de logos, retratos e fotos do OZOYO"
+      >
+        {mediaAssets.map((asset, index) => (
+          <div key={asset.src} className="w-[84vw] shrink-0 snap-start sm:w-[52vw] lg:w-[31vw]">
+            <DownloadCard asset={asset} index={index} />
+          </div>
+        ))}
+      </div>
+      <div className="mt-3 flex items-center justify-between">
+        <span className="mono-label text-[#89788f]">01 / {String(mediaAssets.length).padStart(2, '0')} MATERIAIS</span>
+        <span className="mono-label text-[#89788f]">ARRASTE OU USE AS SETAS</span>
+      </div>
+    </div>
+  );
+}
+
 function MediaKitPage() {
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -482,11 +535,7 @@ function MediaKitPage() {
             </AppLink>
           </div>
 
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {mediaAssets.map((asset, index) => (
-              <DownloadCard key={asset.src} asset={asset} index={index} />
-            ))}
-          </div>
+          <MediaCarousel />
         </div>
       </section>
       <Footer />
