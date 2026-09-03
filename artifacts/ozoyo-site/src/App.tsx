@@ -68,7 +68,6 @@ const navItems = [
   { id: 'sobre', label: 'Sobre' },
   { id: 'som', label: 'Som' },
   { id: 'galeria', label: 'Galeria' },
-  { id: 'contato', label: 'Contato' },
 ];
 
 function AppLink({
@@ -140,14 +139,14 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
           >
             Media kit <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
           </AppLink>
-          <AppLink
-            href="https://wa.me/5512981659485"
-            external
+          <button
+            type="button"
+            onClick={() => scrollTo('contato')}
             className="mono-label border border-[#14051f] px-4 py-2 text-[#14051f] transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
-            testId="link-header-booking"
+            data-testid="button-header-contato"
           >
-            Booking <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
-          </AppLink>
+            Contato <ArrowDown className="ml-1 inline-block h-3 w-3 -rotate-45" />
+          </button>
         </nav>
 
         <button
@@ -179,9 +178,14 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
             <AppLink href={mediaKitPath} className="mono-label flex items-center gap-2 pt-3" testId="link-mobile-media-kit">
               MEDIA KIT <ArrowUpRight className="h-3 w-3" />
             </AppLink>
-            <AppLink href="https://wa.me/5512981659485" external className="mono-label pt-3" testId="link-mobile-booking">
-              FALE SOBRE UM SHOW <ArrowUpRight className="ml-1 inline h-3 w-3" />
-            </AppLink>
+            <button
+              type="button"
+              onClick={() => scrollTo('contato')}
+              className="mono-label flex items-center gap-2 pt-3 text-left"
+              data-testid="button-mobile-contato"
+            >
+              CONTATO <ArrowDown className="h-3 w-3 -rotate-45" />
+            </button>
           </nav>
         </div>
       )}
