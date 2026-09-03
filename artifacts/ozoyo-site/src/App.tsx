@@ -240,10 +240,31 @@ function Intro() {
             <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium leading-[.92] tracking-[-.075em]">
               O que precisou esperar,<br /><span className="text-[#c870dc]">agora está em movimento.</span>
             </h2>
-            <div className="mt-14 grid max-w-[850px] gap-8 text-sm leading-7 text-[#c7b8cf] md:grid-cols-2">
-              <p>OZOYO é o projeto artístico de Felipe, construído a partir de uma relação com a música que começou muito antes dos primeiros palcos.</p>
-              <p>O que começou explorando o Virtual DJ virou uma pesquisa em Indie Dance e Tech House, guiada por groove, movimento e personalidade.</p>
+            <div className="mt-14 grid max-w-[940px] gap-x-10 gap-y-12 text-sm leading-7 text-[#c7b8cf] md:grid-cols-2">
+              <div className="space-y-7">
+                <p>OZOYO é o projeto artístico do joseense Felipe, construído a partir de uma relação com a música que começou muito antes dos primeiros palcos.</p>
+                <p>Ainda jovem, enquanto passava horas explorando o Virtual DJ, Felipe já queria entender como as faixas eram construídas, experimentar transições e descobrir como diferentes sons podiam mudar a sensação de um momento.</p>
+                <p>Naquela época, ser DJ ainda era uma possibilidade distante. A vida levou Felipe por outros caminhos: tornou-se pai muito cedo e, diante das novas responsabilidades, a música precisou esperar.</p>
+              </div>
+              <div className="space-y-7">
+                <p>O interesse, porém, nunca desapareceu. Anos depois, aquela inquietação voltou como a necessidade de descobrir o que aconteceria se finalmente desse espaço para aquilo que sempre fez parte dele.</p>
+                <p>É desse reencontro que nasce OZOYO. O nome já fazia parte de sua história: era um apelido dos tempos de escola, resgatado naturalmente para batizar uma nova fase — carregando memória, identidade e uma ligação direta com quem Felipe sempre foi.</p>
+                <p>Hoje, o projeto pesquisa principalmente o Indie Dance e o Tech House, dois universos guiados por <span className="text-[#c870dc]">groove, movimento e personalidade</span>.</p>
+              </div>
             </div>
+            <div className="mt-14 grid max-w-[940px] gap-8 border-t border-[#f7f1fb]/20 pt-8 md:grid-cols-[.34fr_1fr] md:gap-12">
+              <span className="mono-label text-[#89788f]">A IDENTIDADE<br />NA PISTA</span>
+              <div className="space-y-7 text-sm leading-7 text-[#c7b8cf]">
+                <p>A seleção não parte apenas de gênero ou tendência. OZOYO procura músicas capazes de provocar alguma coisa — um baixo que muda o corpo, um elemento inesperado, uma atmosfera que cria tensão ou aquele detalhe que faz uma faixa permanecer na memória depois da pista.</p>
+                <p>Nos decks, essa pesquisa ganha forma. Seus sets alternam intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: entender quando conduzir, quando surpreender e quando deixar a música fazer o trabalho.</p>
+              </div>
+            </div>
+            <blockquote className="mt-14 max-w-[760px] border-l-2 border-[#c870dc] pl-6 md:pl-8">
+              <p className="display text-[clamp(1.8rem,3.5vw,3.5rem)] leading-[.95] tracking-[-.06em]">
+                O que antes era curiosidade virou escolha.<br />
+                <span className="text-[#c870dc]">O que precisou esperar, agora está em movimento.</span>
+              </p>
+            </blockquote>
           </div>
         </div>
       </div>
