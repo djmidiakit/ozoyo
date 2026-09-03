@@ -81,7 +81,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
             </button>
           ))}
           <AppLink
-            href="https://wa.me/5512996661668"
+            href="https://wa.me/5512981659485"
             external
             className="mono-label border border-[#101114] px-4 py-2 text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
             testId="link-header-booking"
@@ -116,7 +116,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
                 <ArrowDown className="h-6 w-6 -rotate-45" />
               </button>
             ))}
-            <AppLink href="https://wa.me/5512996661668" external className="mono-label pt-3" testId="link-mobile-booking">
+            <AppLink href="https://wa.me/5512981659485" external className="mono-label pt-3" testId="link-mobile-booking">
               FALE SOBRE UM SHOW <ArrowUpRight className="ml-1 inline h-3 w-3" />
             </AppLink>
           </nav>
@@ -321,10 +321,14 @@ function Booking() {
             <p className="mt-12 max-w-[350px] text-sm leading-6 text-[#101114]/70">Shows, festivais, clubs e experiências que pedem um som com identidade.</p>
           </div>
           <div className="lg:pb-1">
-            <AppLink href="https://wa.me/5512996661668" external className="group flex items-center justify-between border-b border-[#101114] pb-5 text-lg" testId="link-whatsapp-booking">
+             <AppLink href="https://wa.me/5512981659485" external className="group flex items-center justify-between border-b border-[#101114] pb-5 text-lg" testId="link-whatsapp-booking">
               <span>Fale com a produção</span><ArrowUpRight className="h-6 w-6 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
-            <p className="mono-label mt-5 text-[#101114]/60">WHATSAPP / +55 12 99666-1668</p>
+             <p className="mono-label mt-5 text-[#101114]/60">WHATSAPP / +55 12 98165-9485</p>
+             <AppLink href="mailto:Ozoyomusic@gmail.com" external className="group mt-10 flex items-center justify-between border-b border-[#101114] pb-5 text-lg" testId="link-email-booking">
+               <span>Ozoyomusic@gmail.com</span><ArrowUpRight className="h-6 w-6 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+             </AppLink>
+             <p className="mono-label mt-5 text-[#101114]/60">E-MAIL / OZOYOMUSIC@GMAIL.COM</p>
           </div>
         </div>
       </div>
