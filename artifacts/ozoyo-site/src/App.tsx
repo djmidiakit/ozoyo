@@ -8,6 +8,8 @@ import NotFound from '@/pages/not-found';
 import { Route, Switch, useLocation, Router as WouterRouter } from 'wouter';
 
 const queryClient = new QueryClient();
+const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
+const mediaKitPath = `${basePath}/media-kit`;
 
 const images = [
   { src: '/images/gallery-ozoyo-01.webp', alt: 'OZOYO tocando para o público sob uma luz verde', label: '01 / AFTER HOURS' },
@@ -30,18 +32,21 @@ function AppLink({
   className = '',
   testId,
   external = false,
+  ariaLabel,
 }: {
   href: string;
   children: ReactNode;
   className?: string;
   testId: string;
   external?: boolean;
+  ariaLabel?: string;
 }) {
   return (
     <a
       href={href}
       className={className}
       data-testid={testId}
+      aria-label={ariaLabel}
       {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
     >
       {children}
@@ -52,6 +57,9 @@ function AppLink({
 function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (open: boolean) => void }) {
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+    if (!document.getElementById(id)) {
+      window.location.href = `${basePath || ''}/#${id}`;
+    }
     setMenuOpen(false);
   };
 
@@ -80,6 +88,14 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
               {item.label}
             </button>
           ))}
+          <AppLink
+            href={mediaKitPath}
+            className="flex h-9 w-9 items-center justify-center border border-[#101114] text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
+            testId="link-header-media-kit"
+            ariaLabel="Abrir mídia kit"
+          >
+            <Download className="h-4 w-4" />
+          </AppLink>
           <AppLink
             href="https://wa.me/5512981659485"
             external
@@ -116,6 +132,9 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
                 <ArrowDown className="h-6 w-6 -rotate-45" />
               </button>
             ))}
+            <AppLink href={mediaKitPath} external={false} className="mono-label flex items-center gap-2 pt-3" testId="link-mobile-media-kit">
+              <Download className="h-4 w-4" /> MEDIA KIT / DOWNLOADS
+            </AppLink>
             <AppLink href="https://wa.me/5512981659485" external className="mono-label pt-3" testId="link-mobile-booking">
               FALE SOBRE UM SHOW <ArrowUpRight className="ml-1 inline h-3 w-3" />
             </AppLink>
