@@ -471,7 +471,7 @@ function DownloadCard({ asset, index, group }: { asset: MediaAsset; index: numbe
         <div className="flex items-start justify-between gap-5">
           <div>
             <span className="mono-label text-[#89788f]">{asset.meta}</span>
-            <h2 className="display mt-2 text-2xl font-medium tracking-[-.04em]">{asset.title}</h2>
+            <h2 className="display mt-2 text-2xl font-medium lowercase tracking-[-.04em]">{asset.title}</h2>
           </div>
           <span className="mono-label text-[#c870dc]">{String(index + 1).padStart(2, '0')}</span>
         </div>
@@ -517,7 +517,7 @@ function MediaCarousel({
       <div className="mb-8 flex flex-col gap-6 border-b border-[#14051f]/20 pb-7 md:flex-row md:items-end md:justify-between">
         <div>
           <span className="mono-label text-[#c870dc]">{sectionNumber} / DISPONÍVEL</span>
-          <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium leading-[.86] tracking-[-.07em]">{title}</h2>
+          <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium lowercase leading-[.86] tracking-[-.07em]">{title}</h2>
           <p className="mt-5 max-w-[520px] text-sm leading-6 text-[#89788f]">{description}</p>
         </div>
         <div className="flex gap-2">
@@ -574,7 +574,7 @@ function VideoDownloads() {
     <section className="mt-16 border-t border-[#14051f]/20 pt-8" data-testid="media-videos">
       <div className="mb-8 border-b border-[#14051f]/20 pb-7">
         <span className="mono-label text-[#c870dc]">03 / DISPONÍVEL</span>
-        <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium leading-[.86] tracking-[-.07em]">
+        <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium lowercase leading-[.86] tracking-[-.07em]">
           Vídeos para divulgação
         </h2>
         <p className="mt-5 max-w-[560px] text-sm leading-6 text-[#89788f]">
@@ -603,7 +603,7 @@ function VideoDownloads() {
               <div className="flex items-start justify-between gap-5">
                 <div>
                   <span className="mono-label text-[#89788f]">{video.meta}</span>
-                  <h3 className="display mt-2 text-2xl font-medium tracking-[-.04em]">{video.title}</h3>
+                  <h3 className="display mt-2 text-2xl font-medium lowercase tracking-[-.04em]">{video.title}</h3>
                 </div>
                 <span className="mono-label text-[#c870dc]">{String(index + 1).padStart(2, '0')}</span>
               </div>
@@ -642,7 +642,7 @@ function MediaKitPage() {
           <div className="flex flex-col gap-8 border-b border-[#14051f]/20 pb-12 md:flex-row md:items-end md:justify-between">
             <div>
               <span className="mono-label text-[#c870dc]">OZOYO / PRESS ASSETS</span>
-              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#c870dc]">.</span></h1>
+              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium lowercase leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#c870dc]">.</span></h1>
               <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#89788f]">
                 Logos, fotos e vídeos oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
               </p>
