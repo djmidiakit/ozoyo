@@ -166,17 +166,21 @@ function Hero() {
               <ArrowDown className="h-4 w-4" />
             </div>
           </div>
-          <div className="mt-12 max-w-[280px] border-t border-[#101114]/35 pt-4 lg:mt-16">
+          <div className="mt-12 max-w-[420px] border-t border-[#101114]/35 pt-4 lg:mt-16">
             <span className="mono-label text-[#75767a]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
+            <p className="mono-label mt-8 text-[#75767a]">PARA BAIXAR OS MATERIAIS, ACESSE AQUI</p>
             <AppLink
               href={mediaKitPath}
-              className="group mt-6 flex w-full max-w-[360px] items-center gap-3 border border-[#101114] px-4 py-3 text-[#101114] transition-colors hover:bg-[#101114] hover:text-[#f7f7f4]"
+              className="group mt-3 flex w-full items-center border-y border-[#101114] py-4 text-[#101114] transition-colors hover:text-[#d77cab]"
               testId="link-hero-media-kit"
               ariaLabel="Acessar os materiais do media kit"
             >
-              <Download className="h-4 w-4 shrink-0 transition-transform group-hover:translate-y-1" />
-              <span className="text-sm leading-5">Para acessar os materiais do media kit, <span className="font-semibold underline underline-offset-4">clique aqui</span></span>
-              <ArrowUpRight className="ml-auto h-4 w-4 shrink-0 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+              <Download className="h-6 w-6 shrink-0 transition-transform group-hover:translate-y-1" />
+              <span className="ml-5">
+                <span className="mono-label block text-[#75767a]">MEDIA KIT / 01</span>
+                <span className="display mt-2 block text-2xl font-medium tracking-[-.05em]">Downloads</span>
+              </span>
+              <ArrowUpRight className="ml-auto h-6 w-6 shrink-0 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
           </div>
         </div>
