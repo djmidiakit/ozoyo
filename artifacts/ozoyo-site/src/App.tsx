@@ -19,25 +19,39 @@ const images = [
   { src: '/images/gallery-ozoyo-05.webp', alt: 'OZOYO diante do público com os braços levantados', label: '05 / FREQUENCY' },
 ];
 
-const mediaAssets = [
+type MediaAsset = {
+  src: string;
+  downloadSrc?: string;
+  alt: string;
+  title: string;
+  meta: string;
+  fileName: string;
+  logo?: boolean;
+};
+
+const studioPhotos: MediaAsset[] = [
+  { src: '/images/ozoyo-studio-6219.webp', downloadSrc: '/images/ozoyo-studio-6219.jpg', alt: 'Retrato de estúdio de OZOYO com óculos escuros', title: 'Estúdio 01', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-01.jpg' },
+  { src: '/images/ozoyo-studio-6207.webp', downloadSrc: '/images/ozoyo-studio-6207.jpg', alt: 'OZOYO de jaqueta e óculos escuros em estúdio', title: 'Estúdio 02', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-02.jpg' },
+  { src: '/images/ozoyo-studio-6127.webp', downloadSrc: '/images/ozoyo-studio-6127.jpg', alt: 'OZOYO de costas com camiseta roxa em estúdio', title: 'Estúdio 03', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-03.jpg' },
+  { src: '/images/ozoyo-studio-6125.webp', downloadSrc: '/images/ozoyo-studio-6125.jpg', alt: 'OZOYO de perfil com camiseta roxa em estúdio', title: 'Estúdio 04', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-04.jpg' },
+  { src: '/images/ozoyo-studio-6100.webp', downloadSrc: '/images/ozoyo-studio-6100.jpg', alt: 'Retrato frontal de OZOYO com camiseta roxa', title: 'Estúdio 05', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-05.jpg' },
+  { src: '/images/ozoyo-studio-6082.webp', downloadSrc: '/images/ozoyo-studio-6082.jpg', alt: 'Retrato oficial de OZOYO em estúdio', title: 'Estúdio 06', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-06.jpg' },
+  { src: '/images/ozoyo-studio-6078.webp', downloadSrc: '/images/ozoyo-studio-6078.jpg', alt: 'Retrato editorial de OZOYO em estúdio', title: 'Estúdio 07', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-07.jpg' },
+  { src: '/images/ozoyo-studio-6065.webp', downloadSrc: '/images/ozoyo-studio-6065.jpg', alt: 'OZOYO posando para retrato oficial', title: 'Estúdio 08', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-08.jpg' },
+  { src: '/images/ozoyo-studio-6062.webp', downloadSrc: '/images/ozoyo-studio-6062.jpg', alt: 'Retrato de divulgação de OZOYO', title: 'Estúdio 09', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-09.jpg' },
+  { src: '/images/ozoyo-studio-6059.webp', downloadSrc: '/images/ozoyo-studio-6059.jpg', alt: 'Retrato de estúdio para divulgação de OZOYO', title: 'Estúdio 10', meta: 'FOTO / JPG', fileName: 'ozoyo-studio-10.jpg' },
+];
+
+const mediaAssets: MediaAsset[] = [
   { src: '/images/logo-ozoyo.png', alt: 'Logo oficial OZOYO', title: 'Logo oficial', meta: 'LOGO / PNG', fileName: 'ozoyo-logo-oficial.png', logo: true },
   { src: '/images/ozoyo-simbolo-preto.png', alt: 'Símbolo do olho OZOYO em preto', title: 'Símbolo preto', meta: 'SÍMBOLO / PNG', fileName: 'ozoyo-simbolo-preto.png', logo: true },
   { src: '/images/ozoyo-simbolo-claro.png', alt: 'Símbolo do olho OZOYO em versão clara', title: 'Símbolo claro', meta: 'SÍMBOLO / PNG', fileName: 'ozoyo-simbolo-claro.png', logo: true },
   { src: '/images/ozoyo-logo-branco-texturizado.png', alt: 'Logo OZOYO branco com acabamento texturizado', title: 'Logo branco texturizado', meta: 'LOGO / PNG', fileName: 'ozoyo-logo-branco-texturizado.png', logo: true },
-  { src: '/images/hero-ozoyo.png', alt: 'Retrato principal de OZOYO', title: 'Retrato principal', meta: 'IMAGEM / PNG', fileName: 'ozoyo-retrato-principal.png' },
-  { src: '/images/about-ozoyo.webp', alt: 'OZOYO durante uma apresentação', title: 'Portrait 02', meta: 'IMAGEM / WEBP', fileName: 'ozoyo-portrait-02.webp' },
-  ...images.map((image, index) => ({
-    src: image.src,
-    alt: image.alt,
-    title: `Galeria ${String(index + 1).padStart(2, '0')}`,
-    meta: 'IMAGEM / WEBP',
-    fileName: `ozoyo-galeria-${String(index + 1).padStart(2, '0')}.webp`,
-  })),
+  ...studioPhotos,
 ];
 
 const logoAssets = mediaAssets.filter((asset) => asset.logo);
 const photoAssets = mediaAssets.filter((asset) => !asset.logo);
-type MediaAsset = (typeof mediaAssets)[number];
 
 const navItems = [
   { id: 'sobre', label: 'Sobre' },
@@ -447,7 +461,7 @@ function DownloadCard({ asset, index, group }: { asset: MediaAsset; index: numbe
           <span className="mono-label text-[#c870dc]">{String(index + 1).padStart(2, '0')}</span>
         </div>
         <a
-          href={asset.src}
+          href={asset.downloadSrc ?? asset.src}
           download={asset.fileName}
           className="mt-5 flex items-center justify-between border-t border-[#14051f]/20 pt-4 transition-colors hover:text-[#c870dc]"
           data-testid={`link-download-asset-${group}-${index}`}
