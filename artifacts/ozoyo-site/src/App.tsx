@@ -266,7 +266,7 @@ function ArtistNote() {
       <div className="container-wide grid gap-12 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
         <div className="relative mx-auto w-full max-w-[520px]">
           <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-[#d77cab]" />
-          <img src="/images/about-leme.png" alt="Retrato de OZOYO com chapéu e jaqueta preta" className="relative aspect-[.78] w-full object-cover grayscale-[.2]" data-testid="img-about-portrait" />
+          <img src="/images/about-ozoyo.webp" alt="Retrato de OZOYO durante uma apresentação" className="relative aspect-[.78] w-full object-cover" data-testid="img-about-portrait" />
           <span className="mono-label absolute bottom-4 right-4 text-[#f7f7f4]">PORTRAIT / 02</span>
         </div>
         <div className="lg:pl-14">
