@@ -45,11 +45,11 @@ const studioPhotos: MediaAsset[] = [
 const promoVideos = [
   {
     previewSrc: '/videos/ozoyo-after-preview.mp4',
-    downloadSrc: '/videos/ozoyo-after-promocional.mp4',
+    downloadSrc: '/videos/ozoyo-after-download.mp4',
     posterSrc: '/videos/ozoyo-after-poster.jpg',
     title: 'OZOYO After',
     meta: 'VÍDEO VERTICAL / MP4 / 00:41',
-    fileName: 'ozoyo-after-promocional.mp4',
+    fileName: 'ozoyo-after-divulgacao.mp4',
   },
 ];
 
