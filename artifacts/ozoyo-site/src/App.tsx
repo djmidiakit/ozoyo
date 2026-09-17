@@ -331,7 +331,7 @@ function Sound() {
         <div className="grid gap-14 lg:grid-cols-[.6fr_1.4fr]">
           <div>
             <h2 className="display max-w-[400px] text-6xl font-medium lowercase leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#c870dc]">é o estúdio.</span></h2>
-            <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Seleção, produção e pesquisa sonora para atravessar a madrugada.</p>
+            <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Ouça meu último set.</p>
           </div>
           <div>
             <div className="mb-8">
