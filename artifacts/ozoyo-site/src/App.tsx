@@ -363,6 +363,24 @@ function Sound() {
             </AppLink>
           </div>
         </div>
+        <div className="mt-14 border-t border-[#14051f]/15 pt-8 md:mt-20 md:pt-12">
+          <div className="mb-5 flex items-center justify-between">
+            <span className="mono-label text-[#89788f]">VIDEO / LIVE SESSION</span>
+            <span className="mono-label text-[#c870dc]">OZOYO</span>
+          </div>
+          <div className="aspect-video overflow-hidden bg-[#14051f]">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/Xt72XhG9Gt0"
+              title="OZOYO — vídeo no YouTube"
+              className="h-full w-full"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              data-testid="iframe-youtube-featured"
+            />
+          </div>
+        </div>
       </div>
     </section>
   );
