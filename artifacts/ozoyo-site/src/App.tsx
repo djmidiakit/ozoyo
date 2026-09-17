@@ -333,7 +333,26 @@ function Sound() {
             <h2 className="display max-w-[400px] text-6xl font-medium lowercase leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#c870dc]">é o estúdio.</span></h2>
             <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Seleção, produção e pesquisa sonora para atravessar a madrugada.</p>
           </div>
-          <div className="divide-y divide-[#14051f]/15 border-y border-[#14051f]/15">
+          <div>
+            <div className="mb-8">
+              <div className="mb-5 flex items-center justify-between">
+                <span className="mono-label text-[#89788f]">VIDEO / LIVE SESSION</span>
+                <span className="mono-label text-[#c870dc]">OZOYO</span>
+              </div>
+              <div className="aspect-video overflow-hidden bg-[#14051f]">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/Xt72XhG9Gt0"
+                  title="OZOYO — vídeo no YouTube"
+                  className="h-full w-full"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                  data-testid="iframe-youtube-featured"
+                />
+              </div>
+            </div>
+            <div className="divide-y divide-[#14051f]/15 border-y border-[#14051f]/15">
             <AppLink
               href="https://soundcloud.com/ozoyo-music"
               external
@@ -361,24 +380,7 @@ function Sound() {
               <span className="flex items-center gap-5"><Instagram className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#89788f]">DAILY / @OZOYOMUSIC</span><span className="display text-3xl">Instagram</span></span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
-          </div>
-        </div>
-        <div className="mt-14 border-t border-[#14051f]/15 pt-8 md:mt-20 md:pt-12">
-          <div className="mb-5 flex items-center justify-between">
-            <span className="mono-label text-[#89788f]">VIDEO / LIVE SESSION</span>
-            <span className="mono-label text-[#c870dc]">OZOYO</span>
-          </div>
-          <div className="aspect-video overflow-hidden bg-[#14051f]">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/Xt72XhG9Gt0"
-              title="OZOYO — vídeo no YouTube"
-              className="h-full w-full"
-              loading="lazy"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen
-              data-testid="iframe-youtube-featured"
-            />
+            </div>
           </div>
         </div>
       </div>
