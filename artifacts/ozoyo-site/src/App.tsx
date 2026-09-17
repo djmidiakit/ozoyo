@@ -168,23 +168,23 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
                 key={item.id}
                 type="button"
                 onClick={() => scrollTo(item.id)}
-                className="display flex items-center justify-between text-left text-4xl font-medium"
+                className="display flex items-center justify-between text-left text-3xl font-medium"
                 data-testid={`button-mobile-nav-${item.id}`}
               >
                 <span>0{index + 1} / {item.label}</span>
                 <ArrowDown className="h-6 w-6 -rotate-45" />
               </button>
             ))}
-            <AppLink href={mediaKitPath} className="mono-label flex items-center gap-2 pt-3" testId="link-mobile-media-kit">
-              MEDIA KIT <ArrowUpRight className="h-3 w-3" />
+            <AppLink href={mediaKitPath} className="display flex items-center justify-between text-3xl font-medium" testId="link-mobile-media-kit">
+              <span>04 / Media kit</span><ArrowUpRight className="h-6 w-6" />
             </AppLink>
             <button
               type="button"
               onClick={() => scrollTo('contato')}
-              className="mono-label flex items-center gap-2 pt-3 text-left"
+              className="display flex items-center justify-between text-left text-3xl font-medium"
               data-testid="button-mobile-contato"
             >
-              CONTATO <ArrowUpRight className="h-3 w-3" />
+              <span>05 / Contato</span><ArrowUpRight className="h-6 w-6" />
             </button>
           </nav>
         </div>
