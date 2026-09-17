@@ -195,43 +195,40 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
 
 function Hero() {
   return (
-    <section className="relative min-h-[720px] bg-[#f7f1fb] pt-[72px] lg:min-h-[calc(100svh-0px)]" data-testid="section-hero">
-      <div className="container-wide grid min-h-[648px] grid-cols-1 lg:min-h-[calc(100svh-72px)] lg:grid-cols-2">
-        <div className="relative flex flex-col justify-center pb-16 pt-16 lg:-translate-y-16 lg:pb-24 lg:pl-[4%] lg:pr-[5%]">
+    <section className="relative min-h-[720px] overflow-hidden bg-[#14051f] pt-[72px] text-[#f7f1fb] lg:min-h-screen" data-testid="section-hero">
+      <img
+        src="/images/hero-ozoyo.png"
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 h-full w-full object-cover object-[58%_center] lg:object-center"
+      />
+      <div className="absolute inset-0 bg-gradient-to-r from-[#14051f]/95 via-[#14051f]/65 to-[#14051f]/25" />
+      <div className="absolute inset-0 bg-gradient-to-t from-[#14051f]/70 via-transparent to-[#14051f]/20" />
+
+      <div className="container-wide relative z-10 flex min-h-[648px] flex-col justify-center lg:min-h-[calc(100svh-72px)]">
+        <div className="relative flex max-w-[720px] flex-col justify-center pb-16 pt-16 lg:-translate-y-8 lg:pb-24 lg:pl-[4%]">
           <div className="reveal reveal-delay-1 flex w-full flex-col items-start">
-            <h1 className="display w-full whitespace-nowrap text-center text-[clamp(5.8rem,20vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#14051f] lg:w-auto lg:self-start lg:text-left lg:text-[clamp(4.8rem,10.5vw,9.5rem)]">
+            <h1 className="display w-full whitespace-nowrap text-center text-[clamp(5.8rem,20vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#f7f1fb] lg:w-auto lg:self-start lg:text-left lg:text-[clamp(4.8rem,10.5vw,9.5rem)]">
               OZOYO
             </h1>
             <p className="mono-label mt-8 text-[1.15rem] font-bold tracking-[.12em] text-[#c870dc]">INDIE DANCE &amp; TECH HOUSE</p>
           </div>
           <div className="reveal reveal-delay-2 mt-5 flex max-w-[380px] items-end justify-between gap-6">
-            <p className="max-w-[290px] text-[1.05rem] leading-7 text-[#89788f]">
+            <p className="max-w-[290px] text-[1.05rem] leading-7 text-[#d8cddd]">
               Um projeto construído entre groove, movimento e personalidade.
             </p>
-            <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#14051f] lg:flex">
+            <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#f7f1fb]/70 lg:flex">
               <ArrowDown className="h-4 w-4" />
             </div>
           </div>
-          <div className="mt-12 max-w-[280px] border-t border-[#14051f]/35 pt-4 lg:mt-16">
-            <span className="mono-label text-[#89788f]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
-          </div>
-        </div>
-        <div className="relative min-h-[520px] overflow-hidden bg-[#14051f] lg:min-h-0">
-          <img
-            src="/images/hero-ozoyo.png"
-            alt="Retrato em preto e branco de OZOYO"
-            className="hero-image h-full w-full scale-[.88] object-cover object-center transition-[filter,transform] duration-700 lg:scale-[.88]"
-            data-testid="img-hero-portrait"
-          />
-          <div className="absolute bottom-6 left-7 right-7 flex items-end justify-between text-[#f7f1fb]">
-            <span className="mono-label">01 — PRESENÇA</span>
-            <span className="mono-label text-[#89788f]">Photo / Studio OZOYO</span>
+          <div className="mt-12 max-w-[280px] border-t border-[#f7f1fb]/35 pt-4 lg:mt-16">
+            <span className="mono-label text-[#d8cddd]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
           </div>
         </div>
       </div>
-      <div className="container-wide flex items-center justify-between border-t border-[#14051f]/15 py-4">
-        <span className="mono-label text-[#89788f]">A música começa aqui</span>
-        <span className="mono-label text-[#89788f]">Scroll to explore ↓</span>
+      <div className="container-wide absolute bottom-0 left-0 right-0 z-10 flex items-center justify-between border-t border-[#f7f1fb]/20 py-4">
+        <span className="mono-label text-[#d8cddd]">A música começa aqui</span>
+        <span className="mono-label text-[#d8cddd]">Scroll to explore ↓</span>
       </div>
     </section>
   );
