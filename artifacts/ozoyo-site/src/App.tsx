@@ -217,9 +217,6 @@ function Hero() {
             <p className="max-w-[290px] text-[1.05rem] leading-7 text-[#d8cddd]">
               Um projeto construído entre groove, movimento e personalidade.
             </p>
-            <div className="hidden h-12 w-12 items-center justify-center rounded-full border border-[#f7f1fb]/70 lg:flex">
-              <ArrowDown className="h-4 w-4" />
-            </div>
           </div>
           <div className="mt-12 max-w-[280px] border-t border-[#f7f1fb]/35 pt-4 lg:mt-16">
             <span className="mono-label text-[#d8cddd]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
