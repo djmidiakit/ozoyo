@@ -200,7 +200,7 @@ function Hero() {
         src="/images/hero-ozoyo.png"
         alt=""
         aria-hidden="true"
-        className="absolute inset-0 h-full w-full object-cover object-[58%_center] lg:object-center"
+        className="absolute inset-0 h-full w-full object-cover object-[58%_center] lg:object-contain lg:object-right"
       />
       <div className="absolute inset-0 bg-gradient-to-r from-[#14051f]/95 via-[#14051f]/65 to-[#14051f]/25" />
       <div className="absolute inset-0 bg-gradient-to-t from-[#14051f]/70 via-transparent to-[#14051f]/20" />
