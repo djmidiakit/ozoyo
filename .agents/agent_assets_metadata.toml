@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "kQb1juIgnC5TRZTBcEvYX"
+uri = "file://artifacts/ozoyo-site/public/images/ozoyo-share.jpg"
+type = "image"
+title = "Imagem de compartilhamento — OZOYO"
+description = "Foto e identidade do OZOYO para a prévia do link no WhatsApp."
+logical_id = "494e23f1-ae64-49c9-abb7-d09f75011f7a"
+content_hash = "sha256:68d8ea2182b2ad462d193a629afe5809b29f6d1ca59b54a5d522eb5cc1b1e7cf"
+size = 47037
+mtime_ms = 1791918595294
+storage_uri = "gcs://replit-rams-assets-reed/rams/assets/repl:c7c95c34-f537-4ebd-8d2c-ed69c1741a6f/494e23f1-ae64-49c9-abb7-d09f75011f7a/0fec9f88-7f20-4a84-816b-f8c5dd6c7186"
+storage_version_token = "1791918644277051"
+content_type = "image/jpeg"
