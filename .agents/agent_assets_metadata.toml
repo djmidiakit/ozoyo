@@ -14,3 +14,17 @@ mtime_ms = 1791918595294
 storage_uri = "gcs://replit-rams-assets-reed/rams/assets/repl:c7c95c34-f537-4ebd-8d2c-ed69c1741a6f/494e23f1-ae64-49c9-abb7-d09f75011f7a/0fec9f88-7f20-4a84-816b-f8c5dd6c7186"
 storage_version_token = "1791918644277051"
 content_type = "image/jpeg"
+
+[[outputs]]
+id = "wgf4glJ3Va9hLYdejkH8O"
+uri = "file://generated-artifacts/ozoyo-vercel.zip"
+type = "unspecified"
+title = "Baixar site OZOYO — GitHub e Vercel"
+description = "ZIP de aproximadamente 92 MB com site independente do Replit, fotos, vídeos, downloads, configuração da Vercel e guia passo a passo."
+logical_id = "8d6c1cdd-3616-4fc3-a55f-915d2b5a627d"
+content_hash = "sha256:94eaa281a1c4a8a5e7dca2e29162c8a4403035423ae0ab06e2a2bfcc8ba65e55"
+size = 96403310
+mtime_ms = 1792677314801
+storage_uri = "gcs://replit-rams-assets-reed/rams/assets/repl:c7c95c34-f537-4ebd-8d2c-ed69c1741a6f/8d6c1cdd-3616-4fc3-a55f-915d2b5a627d/a112a31a-df20-44ed-9865-2e0e98d5b3ea"
+storage_version_token = "1792677343471522"
+content_type = "application/octet-stream"

@@ -1,0 +1,1 @@
+- [Independência de hospedagem](hosting-independence.md) — a versão para Vercel deve funcionar mesmo com a publicação do Replit desligada.
