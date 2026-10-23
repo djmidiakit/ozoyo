@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { ArrowDown, ArrowUpRight, ChevronLeft, ChevronRight, Download, Instagram, Menu, Music2, Play, X, Youtube } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ArrowUpRight, ChevronLeft, ChevronRight, Download, Instagram, Menu, Music2, Play, X, Youtube } from 'lucide-react';
 import { ErrorBoundary } from '@/components/error-boundary';
 import { Toaster } from '@/components/ui/toaster';
 import { TooltipProvider } from '@/components/ui/tooltip';
@@ -98,11 +98,20 @@ function AppLink({
   );
 }
 
-function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (open: boolean) => void }) {
+function Header({
+  menuOpen,
+  setMenuOpen,
+  isMediaKitPage = false,
+}: {
+  menuOpen: boolean;
+  setMenuOpen: (open: boolean) => void;
+  isMediaKitPage?: boolean;
+}) {
+  const siteHomePath = `${basePath || ''}/`;
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
     if (!document.getElementById(id)) {
-      window.location.href = `${basePath || ''}/#${id}`;
+      window.location.href = `${siteHomePath}#${id}`;
     }
     setMenuOpen(false);
   };
@@ -132,13 +141,23 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
               {item.label}
             </button>
           ))}
-          <AppLink
-            href={mediaKitPath}
-            className="mono-label text-[#89788f] transition-colors hover:text-[#14051f]"
-            testId="link-header-media-kit"
-          >
-            Media kit <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
-          </AppLink>
+          {isMediaKitPage ? (
+            <AppLink
+              href={siteHomePath}
+              className="mono-label text-[#89788f] transition-colors hover:text-[#14051f]"
+              testId="link-header-back-to-site"
+            >
+              <ArrowLeft className="mr-1 inline-block h-3 w-3" /> Voltar ao site
+            </AppLink>
+          ) : (
+            <AppLink
+              href={mediaKitPath}
+              className="mono-label text-[#89788f] transition-colors hover:text-[#14051f]"
+              testId="link-header-media-kit"
+            >
+              Media kit <ArrowUpRight className="ml-1 inline-block h-3 w-3" />
+            </AppLink>
+          )}
           <button
             type="button"
             onClick={() => scrollTo('contato')}
@@ -149,6 +168,16 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
           </button>
         </nav>
 
+        {isMediaKitPage && (
+          <AppLink
+            href={siteHomePath}
+            className="ml-auto mr-3 inline-flex items-center gap-1.5 font-sans text-sm text-[#14051f] md:hidden"
+            testId="link-mobile-header-back-to-site"
+          >
+            <ArrowLeft aria-hidden="true" className="h-4 w-4" />
+            Voltar ao site
+          </AppLink>
+        )}
         <button
           type="button"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -175,9 +204,11 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
                 <ArrowUpRight className="h-5 w-5" />
               </button>
             ))}
-            <AppLink href={mediaKitPath} className="flex items-center justify-between font-sans text-xl font-normal" testId="link-mobile-media-kit">
-              <span>04 / Media kit</span><ArrowUpRight className="h-5 w-5" />
-            </AppLink>
+            {!isMediaKitPage && (
+              <AppLink href={mediaKitPath} className="flex items-center justify-between font-sans text-xl font-normal" testId="link-mobile-media-kit">
+                <span>04 / Media kit</span><ArrowUpRight className="h-5 w-5" />
+              </AppLink>
+            )}
             <button
               type="button"
               onClick={() => scrollTo('contato')}
@@ -255,16 +286,18 @@ function Intro() {
             </h2>
             <div className="mt-14 max-w-[940px] text-sm leading-7 text-[#c7b8cf]">
               <p>OZOYO transforma uma antiga paixão pela música em sets de Indie Dance e Tech House guiados por groove, movimento e personalidade.</p>
-              <button
-                type="button"
-                aria-expanded={storyExpanded}
-                aria-controls="about-story-full"
-                onClick={() => setStoryExpanded((expanded) => !expanded)}
-                className="mt-7 inline-flex items-center gap-2 border-b border-[#c870dc]/60 pb-2 text-[#c870dc] transition-colors hover:border-[#c870dc] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c870dc] focus-visible:ring-offset-4 focus-visible:ring-offset-[#14051f]"
-              >
-                {storyExpanded ? 'Mostrar menos' : 'Ler história completa'}
-                <ArrowDown aria-hidden="true" className={`h-4 w-4 transition-transform ${storyExpanded ? 'rotate-180' : ''}`} />
-              </button>
+              {!storyExpanded && (
+                <button
+                  type="button"
+                  aria-expanded={false}
+                  aria-controls="about-story-full"
+                  onClick={() => setStoryExpanded(true)}
+                  className="mt-7 inline-flex items-center gap-2 border-b border-[#c870dc]/60 pb-2 text-[#c870dc] transition-colors hover:border-[#c870dc] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c870dc] focus-visible:ring-offset-4 focus-visible:ring-offset-[#14051f]"
+                >
+                  Ler história completa
+                  <ArrowDown aria-hidden="true" className="h-4 w-4" />
+                </button>
+              )}
               <div
                 id="about-story-full"
                 className={`${storyExpanded ? 'mt-10 space-y-14' : 'hidden'}`}
@@ -299,6 +332,16 @@ function Intro() {
                     <span className="text-[#c870dc]">O que precisou esperar, agora está em movimento.</span>
                   </p>
                 </blockquote>
+                <button
+                  type="button"
+                  aria-expanded={true}
+                  aria-controls="about-story-full"
+                  onClick={() => setStoryExpanded(false)}
+                  className="inline-flex items-center gap-2 border-b border-[#c870dc]/60 pb-2 text-[#c870dc] transition-colors hover:border-[#c870dc] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c870dc] focus-visible:ring-offset-4 focus-visible:ring-offset-[#14051f]"
+                >
+                  Voltar ao tamanho normal
+                  <ArrowDown aria-hidden="true" className="h-4 w-4 rotate-180" />
+                </button>
               </div>
             </div>
           </div>
@@ -527,7 +570,7 @@ function MediaCarousel({
   };
 
   return (
-    <section className="mt-16 border-t border-[#14051f]/20 pt-8 first:mt-12" data-testid={`media-carousel-${group}`}>
+    <section className="mt-16 border-t border-[#14051f]/20 pt-8 first:mt-0 first:border-t-0 first:pt-0" data-testid={`media-carousel-${group}`}>
       <div className="mb-8 flex flex-col gap-6 border-b border-[#14051f]/20 pb-7 md:flex-row md:items-end md:justify-between">
         <div>
           <h2 className="display text-[clamp(2.4rem,5vw,5rem)] font-medium lowercase leading-[.86] tracking-[-.07em]">{title}</h2>
@@ -641,25 +684,9 @@ function MediaKitPage() {
 
   return (
     <main className="site-shell noise min-h-screen bg-[#eee6f4] text-[#14051f]" data-testid="page-media-kit">
-      <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
-      <section className="pb-24 pt-32 md:pb-36 md:pt-40">
+      <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} isMediaKitPage />
+      <section className="pb-24 pt-28 md:pb-36 md:pt-32">
         <div className="container-wide">
-          <div className="flex flex-col gap-8 border-b border-[#14051f]/20 pb-12 md:flex-row md:items-end md:justify-between">
-            <div>
-              <h1 className="display text-[clamp(4rem,10vw,10rem)] font-medium lowercase leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#c870dc]">.</span></h1>
-              <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#89788f]">
-                Logos, fotos e vídeos oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
-              </p>
-            </div>
-            <AppLink
-              href={`${basePath || ''}/`}
-              className="mono-label flex w-fit items-center gap-3 border border-[#14051f] px-5 py-4 transition-colors hover:bg-[#14051f] hover:text-[#f7f1fb]"
-              testId="link-media-kit-home"
-            >
-              <ArrowDown className="h-4 w-4 rotate-90" /> VOLTAR AO SITE
-            </AppLink>
-          </div>
-
           <MediaCarousel
             assets={logoAssets}
             group="logos"
