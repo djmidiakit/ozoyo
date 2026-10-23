@@ -355,7 +355,7 @@ function Sound() {
               className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f1fb]"
               testId="link-soundcloud"
             >
-              <span className="flex items-center gap-5"><Music2 className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#89788f]">MIX / 01</span><span className="display text-3xl">SoundCloud</span></span></span>
+              <span className="flex items-center gap-5"><Music2 className="h-5 w-5" /><span className="display text-3xl">SoundCloud</span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
             <AppLink
@@ -364,7 +364,7 @@ function Sound() {
               className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f1fb]"
               testId="link-youtube"
             >
-              <span className="flex items-center gap-5"><Play className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#89788f]">VIDEO / 01</span><span className="display text-3xl">YouTube</span></span></span>
+              <span className="flex items-center gap-5"><Play className="h-5 w-5" /><span className="display text-3xl">YouTube</span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
             <AppLink
@@ -373,7 +373,7 @@ function Sound() {
               className="group flex items-center justify-between py-7 transition-colors hover:bg-[#f7f1fb]"
               testId="link-instagram"
             >
-              <span className="flex items-center gap-5"><Instagram className="h-5 w-5" /><span><span className="mono-label mb-2 block text-[#89788f]">DAILY / @OZOYOMUSIC</span><span className="display text-3xl">Instagram</span></span></span>
+              <span className="flex items-center gap-5"><Instagram className="h-5 w-5" /><span className="display text-3xl">Instagram</span></span>
               <ArrowUpRight className="h-5 w-5 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </AppLink>
             </div>
