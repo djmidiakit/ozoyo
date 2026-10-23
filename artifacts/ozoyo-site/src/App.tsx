@@ -12,11 +12,11 @@ const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 const mediaKitPath = `${basePath}/media-kit`;
 
 const images = [
-  { src: '/images/gallery-ozoyo-01.webp', alt: 'OZOYO tocando para o público sob uma luz verde', label: '01 / AFTER HOURS' },
-  { src: '/images/gallery-ozoyo-02.webp', alt: 'OZOYO conduzindo a pista com os fones', label: '02 / THE ROOM' },
-  { src: '/images/gallery-ozoyo-03.webp', alt: 'Retrato de OZOYO durante a apresentação', label: '03 / CONNECTION' },
-  { src: '/images/gallery-ozoyo-04.webp', alt: 'OZOYO no comando da cabine entre luzes verdes', label: '04 / MOVEMENT' },
-  { src: '/images/gallery-ozoyo-05.webp', alt: 'OZOYO diante do público com os braços levantados', label: '05 / FREQUENCY' },
+  { src: '/images/gallery-ozoyo-01.webp', alt: 'OZOYO tocando para o público sob uma luz verde' },
+  { src: '/images/gallery-ozoyo-02.webp', alt: 'OZOYO conduzindo a pista com os fones' },
+  { src: '/images/gallery-ozoyo-03.webp', alt: 'Retrato de OZOYO durante a apresentação' },
+  { src: '/images/gallery-ozoyo-04.webp', alt: 'OZOYO no comando da cabine entre luzes verdes' },
+  { src: '/images/gallery-ozoyo-05.webp', alt: 'OZOYO diante do público com os braços levantados' },
 ];
 
 type MediaAsset = {
@@ -168,23 +168,23 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
                 key={item.id}
                 type="button"
                 onClick={() => scrollTo(item.id)}
-                className="display flex items-center justify-between text-left text-3xl font-medium"
+                className="flex items-center justify-between text-left font-sans text-xl font-normal"
                 data-testid={`button-mobile-nav-${item.id}`}
               >
                 <span>0{index + 1} / {item.label}</span>
-                <ArrowDown className="h-6 w-6 -rotate-45" />
+                <ArrowUpRight className="h-5 w-5" />
               </button>
             ))}
-            <AppLink href={mediaKitPath} className="display flex items-center justify-between text-3xl font-medium" testId="link-mobile-media-kit">
-              <span>04 / Media kit</span><ArrowUpRight className="h-6 w-6" />
+            <AppLink href={mediaKitPath} className="flex items-center justify-between font-sans text-xl font-normal" testId="link-mobile-media-kit">
+              <span>04 / Media kit</span><ArrowUpRight className="h-5 w-5" />
             </AppLink>
             <button
               type="button"
               onClick={() => scrollTo('contato')}
-              className="display flex items-center justify-between text-left text-3xl font-medium"
+              className="flex items-center justify-between text-left font-sans text-xl font-normal"
               data-testid="button-mobile-contato"
             >
-              <span>05 / Contato</span><ArrowUpRight className="h-6 w-6" />
+              <span>05 / Contato</span><ArrowUpRight className="h-5 w-5" />
             </button>
           </nav>
         </div>
@@ -408,7 +408,6 @@ function Gallery({ onOpen }: { onOpen: (index: number) => void }) {
         <div className="grid grid-cols-2 gap-3 md:grid-cols-12 md:gap-5">
           <button type="button" onClick={() => onOpen(0)} className="gallery-button group relative col-span-2 aspect-[1.55] overflow-hidden text-left md:col-span-7 md:row-span-2 md:aspect-auto" data-testid="button-gallery-0">
             <img src={images[0].src} alt={images[0].alt} className="h-full w-full object-cover" />
-            <span className="mono-label absolute bottom-4 left-4 opacity-0 transition-opacity group-hover:opacity-100">{images[0].label}</span>
           </button>
           {images.slice(1).map((image, index) => (
             <button
@@ -419,7 +418,6 @@ function Gallery({ onOpen }: { onOpen: (index: number) => void }) {
               data-testid={`button-gallery-${index + 1}`}
             >
               <img src={image.src} alt={image.alt} className="h-full w-full object-cover" />
-              <span className="mono-label absolute bottom-3 left-3 opacity-0 transition-opacity group-hover:opacity-100">{image.label}</span>
             </button>
           ))}
         </div>
@@ -669,33 +667,7 @@ function MediaKitPage() {
           <VideoDownloads />
         </div>
       </section>
-      <Footer />
     </main>
-  );
-}
-
-function Footer() {
-  const scrollTop = () => window.scrollTo({ top: 0, behavior: 'smooth' });
-  return (
-    <footer className="bg-[#14051f] py-12 text-[#f7f1fb]" data-testid="section-footer">
-      <div className="container-wide">
-        <div className="flex flex-col gap-12 border-b border-[#f7f1fb]/20 pb-16 md:flex-row md:items-end md:justify-between">
-          <div>
-            <img src="/images/ozoyo-simbolo-preto.png" alt="Símbolo OZOYO" className="h-16 w-16 object-contain invert" data-testid="img-footer-logo" />
-            <p className="mono-label mt-7 max-w-[250px] leading-5 text-[#89788f]">A música começa no corpo.<br />O resto é frequência.</p>
-          </div>
-          <div className="flex gap-7">
-            <AppLink href="https://www.instagram.com/ozoyomusic/" external className="underline-link mono-label" testId="link-footer-instagram">Instagram</AppLink>
-            <AppLink href="https://soundcloud.com/ozoyo-music" external className="underline-link mono-label" testId="link-footer-soundcloud">SoundCloud</AppLink>
-            <AppLink href="https://www.youtube.com/@OzoyoMusic" external className="underline-link mono-label" testId="link-footer-youtube">YouTube</AppLink>
-          </div>
-        </div>
-        <div className="flex flex-col justify-between gap-4 pt-6 sm:flex-row">
-          <span className="mono-label text-[#89788f]">© 2024 OZOYO / TODOS OS DIREITOS RESERVADOS</span>
-          <button type="button" onClick={scrollTop} className="mono-label flex items-center gap-2 text-[#c870dc]" data-testid="button-footer-top">Voltar ao topo <ArrowDown className="h-3 w-3 rotate-180" /></button>
-        </div>
-      </div>
-    </footer>
   );
 }
 
@@ -722,7 +694,6 @@ function Lightbox({ index, onClose, onChange }: { index: number; onClose: () => 
       <div className="flex max-h-[90vh] max-w-[min(88vw,1000px)] flex-col items-center">
         <img src={image.src} alt={image.alt} className="max-h-[77vh] w-auto max-w-full object-contain" data-testid={`img-lightbox-${index}`} />
         <div className="mt-5 flex w-full items-center justify-between gap-8 text-[#f7f1fb]">
-          <span className="mono-label">{image.label}</span>
           <span className="mono-label text-[#89788f]">{index + 1} / {images.length}</span>
         </div>
       </div>
@@ -746,7 +717,6 @@ function Home() {
       <ArtistNote />
       <Gallery onOpen={setLightboxIndex} />
       <Booking />
-      <Footer />
       {lightboxIndex !== null && <Lightbox index={lightboxIndex} onClose={closeLightbox} onChange={setLightboxIndex} />}
     </main>
   );
