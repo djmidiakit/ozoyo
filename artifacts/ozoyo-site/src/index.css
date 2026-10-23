@@ -149,6 +149,7 @@
 @media (max-width: 767px) {
   .container-wide { width: min(100% - 2rem, 1380px); }
   .display { letter-spacing: -.07em; }
+  .marquee-track { animation-duration: 60s; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
