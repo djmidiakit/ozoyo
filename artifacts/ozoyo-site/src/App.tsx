@@ -393,12 +393,8 @@ function ArtistNote() {
           <img src="/images/about-ozoyo.webp" alt="Retrato de OZOYO durante uma apresentação" className="relative aspect-[.78] w-full object-cover" data-testid="img-about-portrait" />
         </div>
         <div className="lg:pl-14">
-            <span className="mono-label text-[#c870dc]">A PESQUISA CONTINUA</span>
-          <h2 className="display mt-7 max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium lowercase leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#89788f]">É sobre criar espaço.</span></h2>
+          <h2 className="display max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium lowercase leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#89788f]">É sobre criar espaço.</span></h2>
             <p className="mt-10 max-w-[500px] text-base leading-7 text-[#89788f]">Nos decks, Felipe lê o momento e alterna intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: conduzir, surpreender e deixar a música fazer o trabalho.</p>
-          <div className="mt-12 border-t border-[#14051f]/15 pt-5">
-            <span className="mono-label text-[#89788f]">BASEADO EM SÃO JOSÉ DOS CAMPOS / BRASIL</span>
-          </div>
         </div>
       </div>
     </section>
@@ -440,10 +436,6 @@ function Booking() {
   return (
     <section id="contato" className="pink-block py-24 md:py-36" data-testid="section-booking">
       <div className="container-wide">
-        <div className="mb-16 flex items-center justify-between border-b border-[#14051f]/20 pb-4">
-          <span className="mono-label">05 / BOOKING</span>
-          <span className="mono-label">LET'S MAKE IT LOUD</span>
-        </div>
         <div className="grid gap-14 lg:grid-cols-[1fr_.72fr] lg:items-end">
           <div>
             <h2 className="display max-w-[900px] text-[clamp(3.5rem,9vw,9rem)] font-medium lowercase leading-[.8] tracking-[-.1em]">Vamos fazer<br />acontecer<span className="text-[#f7f1fb]">.</span></h2>
