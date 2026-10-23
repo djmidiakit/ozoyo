@@ -214,9 +214,6 @@ function Hero() {
           </div>
         </div>
       </div>
-      <div className="container-wide absolute bottom-0 left-0 right-0 z-10 flex items-center justify-between border-t border-[#f7f1fb]/20 py-4">
-        <span className="mono-label text-[#d8cddd]">A música começa aqui</span>
-      </div>
     </section>
   );
 }
