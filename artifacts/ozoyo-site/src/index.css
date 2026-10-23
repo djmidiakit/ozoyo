@@ -149,10 +149,10 @@
 @media (max-width: 767px) {
   .container-wide { width: min(100% - 2rem, 1380px); }
   .display { letter-spacing: -.07em; }
-  .marquee-track { animation-duration: 120s; }
+  .marquee-track { animation-duration: 90s; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
-  .marquee-track { animation-duration: 180s !important; }
+  .marquee-track { animation-duration: 120s !important; }
 }
