@@ -405,6 +405,7 @@ function Gallery({ onOpen }: { onOpen: (index: number) => void }) {
   return (
     <section id="galeria" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-32" data-testid="section-gallery">
       <div className="container-wide">
+        <h2 className="display mb-12 max-w-[400px] text-6xl font-medium lowercase leading-[.88] tracking-[-.08em] md:text-8xl">Galeria</h2>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-12 md:gap-5">
           <button type="button" onClick={() => onOpen(0)} className="gallery-button group relative col-span-2 aspect-[1.55] overflow-hidden text-left md:col-span-7 md:row-span-2 md:aspect-auto" data-testid="button-gallery-0">
             <img src={images[0].src} alt={images[0].alt} className="h-full w-full object-cover" />
@@ -714,8 +715,8 @@ function Home() {
       <Marquee />
       <ArtistNote />
       <Sound />
-      <MediaKitSection />
       <Gallery onOpen={setLightboxIndex} />
+      <MediaKitSection />
       <Booking />
       {lightboxIndex !== null && <Lightbox index={lightboxIndex} onClose={closeLightbox} onChange={setLightboxIndex} />}
     </main>
