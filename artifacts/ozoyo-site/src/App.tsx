@@ -488,13 +488,11 @@ function DownloadCard({ asset, index, group }: { asset: MediaAsset; index: numbe
 function MediaCarousel({
   assets,
   group,
-  sectionNumber,
   title,
   description,
 }: {
   assets: MediaAsset[];
   group: string;
-  sectionNumber: string;
   title: string;
   description: string;
 }) {
@@ -512,8 +510,7 @@ function MediaCarousel({
     <section className="mt-16 border-t border-[#14051f]/20 pt-8 first:mt-12" data-testid={`media-carousel-${group}`}>
       <div className="mb-8 flex flex-col gap-6 border-b border-[#14051f]/20 pb-7 md:flex-row md:items-end md:justify-between">
         <div>
-          <span className="mono-label text-[#c870dc]">{sectionNumber} / DISPONÍVEL</span>
-          <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium lowercase leading-[.86] tracking-[-.07em]">{title}</h2>
+          <h2 className="display text-[clamp(2.4rem,5vw,5rem)] font-medium lowercase leading-[.86] tracking-[-.07em]">{title}</h2>
           <p className="mt-5 max-w-[520px] text-sm leading-6 text-[#89788f]">{description}</p>
         </div>
         <div className="flex gap-2">
@@ -557,10 +554,6 @@ function MediaCarousel({
           </div>
         ))}
       </div>
-      <div className="mt-3 flex items-center justify-between">
-        <span className="mono-label text-[#89788f]">{sectionNumber} / {String(assets.length).padStart(2, '0')} MATERIAIS</span>
-        <span className="mono-label text-[#89788f]">ARRASTE OU USE AS SETAS</span>
-      </div>
     </section>
   );
 }
@@ -569,8 +562,7 @@ function VideoDownloads() {
   return (
     <section className="mt-16 border-t border-[#14051f]/20 pt-8" data-testid="media-videos">
       <div className="mb-8 border-b border-[#14051f]/20 pb-7">
-        <span className="mono-label text-[#c870dc]">03 / DISPONÍVEL</span>
-        <h2 className="display mt-4 text-[clamp(2.4rem,5vw,5rem)] font-medium lowercase leading-[.86] tracking-[-.07em]">
+        <h2 className="display text-[clamp(2.4rem,5vw,5rem)] font-medium lowercase leading-[.86] tracking-[-.07em]">
           Vídeos para divulgação
         </h2>
         <p className="mt-5 max-w-[560px] text-sm leading-6 text-[#89788f]">
@@ -616,9 +608,6 @@ function VideoDownloads() {
           </article>
         ))}
       </div>
-      <div className="mt-3">
-        <span className="mono-label text-[#89788f]">03 / {String(promoVideos.length).padStart(2, '0')} MATERIAL</span>
-      </div>
     </section>
   );
 }
@@ -637,8 +626,7 @@ function MediaKitPage() {
         <div className="container-wide">
           <div className="flex flex-col gap-8 border-b border-[#14051f]/20 pb-12 md:flex-row md:items-end md:justify-between">
             <div>
-              <span className="mono-label text-[#c870dc]">OZOYO / PRESS ASSETS</span>
-              <h1 className="display mt-5 text-[clamp(4rem,10vw,10rem)] font-medium lowercase leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#c870dc]">.</span></h1>
+              <h1 className="display text-[clamp(4rem,10vw,10rem)] font-medium lowercase leading-[.8] tracking-[-.09em]">Downloads<span className="text-[#c870dc]">.</span></h1>
               <p className="mt-8 max-w-[520px] text-sm leading-7 text-[#89788f]">
                 Logos, fotos e vídeos oficiais disponíveis para divulgação. Baixe cada arquivo separadamente.
               </p>
@@ -655,14 +643,12 @@ function MediaKitPage() {
           <MediaCarousel
             assets={logoAssets}
             group="logos"
-            sectionNumber="01"
             title="Logos oficiais"
             description="Acesse o logo oficial do OZOYO para divulgação e produção de conteúdo."
           />
           <MediaCarousel
             assets={photoAssets}
             group="fotos"
-            sectionNumber="02"
             title="Fotos oficiais"
             description="Deslize para conhecer e baixar os retratos e registros oficiais do OZOYO."
           />
