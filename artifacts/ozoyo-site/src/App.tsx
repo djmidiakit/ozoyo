@@ -211,15 +211,6 @@ function Hero() {
             <h1 className="display w-full whitespace-nowrap text-center text-[clamp(5.8rem,20vw,9.5rem)] font-semibold leading-[.82] tracking-[-.105em] text-[#f7f1fb] lg:w-auto lg:self-start lg:text-left lg:text-[clamp(4.8rem,10.5vw,9.5rem)]">
               OZOYO
             </h1>
-            <p className="mono-label mt-8 text-[1.15rem] font-bold tracking-[.12em] text-[#c870dc]">INDIE DANCE &amp; TECH HOUSE</p>
-          </div>
-          <div className="reveal reveal-delay-2 mt-5 flex max-w-[380px] items-end justify-between gap-6">
-            <p className="max-w-[290px] text-[1.05rem] leading-7 text-[#d8cddd]">
-              Um projeto construído entre groove, movimento e personalidade.
-            </p>
-          </div>
-          <div className="mt-12 max-w-[280px] border-t border-[#f7f1fb]/35 pt-4 lg:mt-16">
-            <span className="mono-label text-[#d8cddd]">SÃO JOSÉ DOS CAMPOS · BRASIL</span>
           </div>
         </div>
       </div>
@@ -234,11 +225,9 @@ function MediaKitSection() {
   return (
     <section className="bg-[#eee6f4] py-20 md:py-28" data-testid="section-media-kit-teaser">
       <div className="container-wide">
-        <div className="grid gap-10 border-y border-[#14051f]/20 py-8 md:grid-cols-[.3fr_1fr_auto] md:items-end md:gap-12 md:py-10">
-          <span className="mono-label text-[#89788f]">MATERIAIS / OZOYO</span>
+        <div className="grid gap-10 border-y border-[#14051f]/20 py-8 md:grid-cols-[1fr_auto] md:items-end md:gap-12 md:py-10">
           <div>
             <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium lowercase leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#c870dc]">.</span></h2>
-            <p className="mt-7 max-w-[480px] text-sm leading-6 text-[#89788f]">Acesse os retratos, imagens da galeria e o logo oficial do OZOYO para divulgação.</p>
           </div>
           <AppLink
             href={mediaKitPath}
@@ -256,30 +245,42 @@ function MediaKitSection() {
 }
 
 function Intro() {
+  const [storyExpanded, setStoryExpanded] = useState(false);
+
   return (
     <section id="sobre" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-36" data-testid="section-about-intro">
       <div className="container-wide">
-        <div className="mb-20 flex items-center justify-between border-b border-[#f7f1fb]/20 pb-4">
-          <span className="mono-label text-[#c870dc]">02 / SOBRE</span>
-          <span className="mono-label text-[#89788f]">THE PROJECT</span>
-        </div>
-        <div className="grid gap-14 lg:grid-cols-[.3fr_1fr]">
-          <div className="mono-label text-[#89788f]">UMA HISTÓRIA<br />EM MOVIMENTO</div>
+        <div className="max-w-[1000px]">
           <div>
             <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium lowercase leading-[.92] tracking-[-.075em]">
               O que precisou esperar,<br /><span className="text-[#c870dc]">agora está em movimento.</span>
             </h2>
-            <div className="mt-14 grid max-w-[940px] gap-x-10 gap-y-12 text-sm leading-7 text-[#c7b8cf] md:grid-cols-2">
-              <div className="space-y-7">
-                <p>OZOYO é o projeto artístico do joseense Felipe, construído a partir de uma relação com a música que começou muito antes dos primeiros palcos.</p>
-                <p>Ainda jovem, enquanto passava horas explorando o Virtual DJ, Felipe já queria entender como as faixas eram construídas, experimentar transições e descobrir como diferentes sons podiam mudar a sensação de um momento.</p>
-                <p>Naquela época, ser DJ ainda era uma possibilidade distante. A vida levou Felipe por outros caminhos: tornou-se pai muito cedo e, diante das novas responsabilidades, a música precisou esperar.</p>
+            <div className="mt-14 max-w-[940px] text-sm leading-7 text-[#c7b8cf]">
+              <p>OZOYO é o projeto artístico do joseense Felipe, construído a partir de uma relação com a música que começou muito antes dos primeiros palcos.</p>
+              <div
+                id="about-story-full"
+                className={`${storyExpanded ? 'mt-7 grid gap-x-10 gap-y-7 md:grid-cols-2' : 'hidden'}`}
+              >
+                <div className="space-y-7">
+                  <p>Ainda jovem, enquanto passava horas explorando o Virtual DJ, Felipe já queria entender como as faixas eram construídas, experimentar transições e descobrir como diferentes sons podiam mudar a sensação de um momento.</p>
+                  <p>Naquela época, ser DJ ainda era uma possibilidade distante. A vida levou Felipe por outros caminhos: tornou-se pai muito cedo e, diante das novas responsabilidades, a música precisou esperar.</p>
+                  <p>O interesse, porém, nunca desapareceu. Anos depois, aquela inquietação voltou como a necessidade de descobrir o que aconteceria se finalmente desse espaço para aquilo que sempre fez parte dele.</p>
+                </div>
+                <div className="space-y-7">
+                  <p>É desse reencontro que nasce OZOYO. O nome já fazia parte de sua história: era um apelido dos tempos de escola, resgatado naturalmente para batizar uma nova fase — carregando memória, identidade e uma ligação direta com quem Felipe sempre foi.</p>
+                  <p>Hoje, o projeto pesquisa principalmente o Indie Dance e o Tech House, dois universos guiados por <span className="text-[#c870dc]">groove, movimento e personalidade</span>.</p>
+                </div>
               </div>
-              <div className="space-y-7">
-                <p>O interesse, porém, nunca desapareceu. Anos depois, aquela inquietação voltou como a necessidade de descobrir o que aconteceria se finalmente desse espaço para aquilo que sempre fez parte dele.</p>
-                <p>É desse reencontro que nasce OZOYO. O nome já fazia parte de sua história: era um apelido dos tempos de escola, resgatado naturalmente para batizar uma nova fase — carregando memória, identidade e uma ligação direta com quem Felipe sempre foi.</p>
-                <p>Hoje, o projeto pesquisa principalmente o Indie Dance e o Tech House, dois universos guiados por <span className="text-[#c870dc]">groove, movimento e personalidade</span>.</p>
-              </div>
+              <button
+                type="button"
+                aria-expanded={storyExpanded}
+                aria-controls="about-story-full"
+                onClick={() => setStoryExpanded((expanded) => !expanded)}
+                className="mt-7 inline-flex items-center gap-2 border-b border-[#c870dc]/60 pb-2 text-[#c870dc] transition-colors hover:border-[#c870dc] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c870dc] focus-visible:ring-offset-4 focus-visible:ring-offset-[#14051f]"
+              >
+                {storyExpanded ? 'Mostrar menos' : 'Ler história completa'}
+                <ArrowDown aria-hidden="true" className={`h-4 w-4 transition-transform ${storyExpanded ? 'rotate-180' : ''}`} />
+              </button>
             </div>
           </div>
         </div>
