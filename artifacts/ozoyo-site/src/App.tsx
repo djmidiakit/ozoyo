@@ -712,9 +712,9 @@ function Home() {
       <Hero />
       <Intro />
       <Marquee />
+      <ArtistNote />
       <Sound />
       <MediaKitSection />
-      <ArtistNote />
       <Gallery onOpen={setLightboxIndex} />
       <Booking />
       {lightboxIndex !== null && <Lightbox index={lightboxIndex} onClose={closeLightbox} onChange={setLightboxIndex} />}
