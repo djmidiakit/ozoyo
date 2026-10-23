@@ -195,7 +195,7 @@ function Header({ menuOpen, setMenuOpen }: { menuOpen: boolean; setMenuOpen: (op
 
 function Hero() {
   return (
-    <section className="relative min-h-[720px] overflow-hidden bg-[#14051f] pt-[72px] text-[#f7f1fb] lg:min-h-screen" data-testid="section-hero">
+    <section id="inicio" className="relative min-h-[720px] overflow-hidden bg-[#14051f] pt-[72px] text-[#f7f1fb] lg:min-h-screen" data-testid="section-hero">
       <img
         src="/images/hero-ozoyo.png"
         alt=""
@@ -453,6 +453,26 @@ function Booking() {
   );
 }
 
+function SiteFooter() {
+  return (
+    <footer className="bg-[#14051f] text-[#f7f1fb]" data-testid="site-footer">
+      <div className="container-wide flex min-h-16 items-center justify-between border-t border-[#f7f1fb]/20 py-4">
+        <a href="#inicio" aria-label="Voltar para o início" data-testid="link-footer-logo">
+          <img src="/images/ozoyo-simbolo-claro.png" alt="Símbolo OZOYO" className="h-6 w-6 object-contain" />
+        </a>
+        <a
+          href="#inicio"
+          className="mono-label inline-flex items-center gap-2 text-[#f7f1fb]/80 transition-colors hover:text-[#f7f1fb] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c870dc]"
+          data-testid="link-footer-back-to-top"
+        >
+          Voltar para o início
+          <ArrowUpRight aria-hidden="true" className="h-3 w-3 -rotate-45" />
+        </a>
+      </div>
+    </footer>
+  );
+}
+
 function DownloadCard({ asset, index, group }: { asset: MediaAsset; index: number; group: string }) {
   return (
     <article className="group border border-[#14051f]/20 bg-[#f7f1fb]" data-testid={`card-media-asset-${group}-${index}`}>
@@ -705,6 +725,7 @@ function Home() {
       <Gallery onOpen={setLightboxIndex} />
       <MediaKitSection />
       <Booking />
+      <SiteFooter />
       {lightboxIndex !== null && <Lightbox index={lightboxIndex} onClose={closeLightbox} onChange={setLightboxIndex} />}
     </main>
   );
