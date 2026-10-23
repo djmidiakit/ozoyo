@@ -710,10 +710,10 @@ function Home() {
     <main className="site-shell noise" data-testid="page-home">
       <Header menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
       <Hero />
-      <MediaKitSection />
       <Intro />
       <Marquee />
       <Sound />
+      <MediaKitSection />
       <ArtistNote />
       <Gallery onOpen={setLightboxIndex} />
       <Booking />
