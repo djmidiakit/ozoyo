@@ -225,6 +225,7 @@ function MediaKitSection() {
         <div className="grid gap-10 border-y border-[#14051f]/20 py-8 md:grid-cols-[1fr_auto] md:items-end md:gap-12 md:py-10">
           <div>
             <h2 className="display text-[clamp(3.2rem,7vw,7rem)] font-medium lowercase leading-[.82] tracking-[-.08em]">Media kit<span className="text-[#c870dc]">.</span></h2>
+            <p className="mt-4 text-sm leading-6 text-[#89788f]">Material oficial pra propaganda</p>
           </div>
           <AppLink
             href={mediaKitPath}
@@ -405,7 +406,7 @@ function Gallery({ onOpen }: { onOpen: (index: number) => void }) {
   return (
     <section id="galeria" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-32" data-testid="section-gallery">
       <div className="container-wide">
-        <h2 className="display mb-12 max-w-[400px] text-6xl font-medium lowercase leading-[.88] tracking-[-.08em] md:text-8xl">Galeria</h2>
+        <h2 className="display mb-12 text-[clamp(3.2rem,7vw,7rem)] font-medium lowercase leading-[.82] tracking-[-.08em]">Galeria<span className="text-[#c870dc]">.</span></h2>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5">
           <button type="button" onClick={() => onOpen(0)} className="gallery-button group relative col-span-2 aspect-[1.55] overflow-hidden text-left md:col-span-1 md:aspect-[1.25]" data-testid="button-gallery-0">
             <img src={images[0].src} alt={images[0].alt} className="h-full w-full object-cover" />
