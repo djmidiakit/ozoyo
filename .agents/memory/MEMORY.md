@@ -1,1 +1,2 @@
 - [Independência de hospedagem](hosting-independence.md) — a versão para Vercel deve funcionar mesmo com a publicação do Replit desligada.
+- [Auditoria de exportações](export-audits.md) — exportações pnpm independentes dentro do repositório precisam de auditoria fora do workspace ancestral.
