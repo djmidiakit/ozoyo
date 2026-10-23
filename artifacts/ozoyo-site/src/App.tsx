@@ -388,11 +388,11 @@ function ArtistNote() {
   return (
     <section className="bg-[#f7f1fb] py-24 md:py-36" data-testid="section-artist-note">
       <div className="container-wide grid gap-12 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
-        <div className="relative mx-auto w-full max-w-[520px]">
+        <div className="relative order-2 mx-auto w-full max-w-[520px] lg:order-1">
           <div className="absolute -bottom-4 -left-4 h-24 w-24 border-b border-l border-[#c870dc]" />
           <img src="/images/about-ozoyo.webp" alt="Retrato de OZOYO durante uma apresentação" className="relative aspect-[.78] w-full object-cover" data-testid="img-about-portrait" />
         </div>
-        <div className="lg:pl-14">
+        <div className="order-1 lg:order-2 lg:pl-14">
           <h2 className="display max-w-[650px] text-[clamp(2.9rem,6vw,6.1rem)] font-medium lowercase leading-[.9] tracking-[-.08em]">Não é só sobre tocar.<br /><span className="text-[#89788f]">É sobre criar espaço.</span></h2>
             <p className="mt-10 max-w-[500px] text-base leading-7 text-[#89788f]">Nos decks, Felipe lê o momento e alterna intensidade e espaço sem perder o fio da pista. Existe técnica, mas também existe instinto: conduzir, surpreender e deixar a música fazer o trabalho.</p>
         </div>
