@@ -220,7 +220,7 @@ function Hero() {
 
 function MediaKitSection() {
   return (
-    <section className="bg-[#eee6f4] py-20 md:py-28" data-testid="section-media-kit-teaser">
+    <section className="bg-[#eee6f4] pt-0 pb-20 md:pb-28" data-testid="section-media-kit-teaser">
       <div className="container-wide">
         <div className="grid gap-10 border-y border-[#14051f]/20 py-8 md:grid-cols-[1fr_auto] md:items-end md:gap-12 md:py-10">
           <div>
@@ -326,7 +326,7 @@ function Marquee() {
 
 function Sound() {
   return (
-    <section id="som" className="bg-[#eee6f4] py-24 md:py-32" data-testid="section-sound">
+    <section id="som" className="bg-[#eee6f4] pt-24 pb-4 md:pt-32 md:pb-6" data-testid="section-sound">
       <div className="container-wide">
         <div className="grid gap-14 lg:grid-cols-[.6fr_1.4fr]">
           <div>
