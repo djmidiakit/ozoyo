@@ -459,7 +459,7 @@ function Gallery({ onOpen }: { onOpen: (index: number) => void }) {
               type="button"
               key={image.src}
               onClick={() => onOpen(index + 1)}
-              className="gallery-button group relative col-span-1 aspect-[.78] overflow-hidden text-left md:aspect-[1.25]"
+              className={`gallery-button group relative col-span-1 aspect-[.78] overflow-hidden text-left md:aspect-[1.25] ${index === 1 ? 'md:row-span-2 md:aspect-auto' : ''}`}
               data-testid={`button-gallery-${index + 1}`}
             >
               <img src={image.src} alt={image.alt} className="h-full w-full object-cover" />
