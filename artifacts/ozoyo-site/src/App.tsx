@@ -285,12 +285,12 @@ function Intro() {
   return (
     <section id="sobre" className="bg-[#14051f] py-24 text-[#f7f1fb] md:py-36" data-testid="section-about-intro">
       <div className="container-wide">
-        <div className="max-w-[1000px]">
+        <div className="mx-auto max-w-[1000px] text-center">
           <div>
-            <h2 className="display max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium lowercase leading-[.92] tracking-[-.075em]">
+            <h2 className="display mx-auto max-w-[1000px] text-[clamp(2.8rem,6vw,6.7rem)] font-medium lowercase leading-[.92] tracking-[-.075em]">
               O que precisou esperar,<br /><span className="text-[#c870dc]">agora está em movimento.</span>
             </h2>
-            <div className="mt-14 max-w-[940px] text-sm leading-7 text-[#c7b8cf]">
+            <div className="mx-auto mt-14 max-w-[940px] text-sm leading-7 text-[#c7b8cf]">
               <p>OZOYO transforma uma antiga paixão pela música em sets de Indie Dance e Tech House guiados por groove, movimento e personalidade.</p>
               {!storyExpanded && (
                 <button
@@ -306,7 +306,7 @@ function Intro() {
               )}
               <div
                 id="about-story-full"
-                className={`${storyExpanded ? 'mt-10 space-y-14' : 'hidden'}`}
+                className={`${storyExpanded ? 'mt-10 space-y-14 text-left' : 'hidden'}`}
               >
                 <div className="grid gap-x-10 gap-y-7 text-sm leading-7 text-[#c7b8cf] md:grid-cols-2">
                   <div className="space-y-7">
