@@ -505,10 +505,7 @@ function Booking() {
 function SiteFooter() {
   return (
     <footer className="bg-[#14051f] text-[#f7f1fb]" data-testid="site-footer">
-      <div className="container-wide flex min-h-16 items-center justify-between border-t border-[#f7f1fb]/20 py-4">
-        <a href="#inicio" aria-label="Voltar para o início" data-testid="link-footer-logo">
-          <img src="/images/ozoyo-simbolo-claro.png" alt="Símbolo OZOYO" className="h-6 w-6 object-contain" />
-        </a>
+      <div className="container-wide flex min-h-16 items-center justify-end border-t border-[#f7f1fb]/20 py-4">
         <a
           href="#inicio"
           className="mono-label inline-flex items-center gap-2 text-[#f7f1fb]/80 transition-colors hover:text-[#f7f1fb] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c870dc]"
