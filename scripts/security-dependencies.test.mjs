@@ -24,6 +24,10 @@ function* walk(dir) {
 }
 
 const versions = {
+  "body-parser": "2.3.0",
+  pnpm: "10.28.0",
+  vite: "7.3.6",
+  zod: "3.25.76",
   "fast-uri": "3.1.4",
   "proxy-addr": "2.0.7",
   "markdown-it": "14.3.0",

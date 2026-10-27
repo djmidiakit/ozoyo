@@ -1,2 +1,3 @@
 - [Independência de hospedagem](hosting-independence.md) — a versão para Vercel deve funcionar mesmo com a publicação do Replit desligada.
 - [Auditoria de exportações](export-audits.md) — exportações pnpm independentes dentro do repositório precisam de auditoria fora do workspace ancestral.
+- [Gerenciamento do pnpm](pnpm-tool-management.md) — a troca automática de versão pode causar recursão; usar o gerenciador como dependência local.

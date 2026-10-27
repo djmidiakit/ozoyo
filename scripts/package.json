@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "export:ozoyo": "node ./src/export-ozoyo.mjs",
     "hello": "tsx ./src/hello.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
