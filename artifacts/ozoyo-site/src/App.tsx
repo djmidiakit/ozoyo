@@ -381,20 +381,32 @@ function Sound() {
         <div className="grid gap-14 lg:grid-cols-[.6fr_1.4fr]">
           <div>
             <h2 className="display max-w-[400px] text-6xl font-medium lowercase leading-[.88] tracking-[-.08em] md:text-8xl">A pista<br /><span className="text-[#c870dc]">é o estúdio.</span></h2>
-            <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Ouça meu último set.</p>
+            <p className="mt-9 max-w-[270px] text-sm leading-6 text-[#89788f]">Ouça meus sets.</p>
           </div>
           <div>
-            <div className="mb-8">
+            <div className="mb-8 space-y-8">
               <div className="aspect-video overflow-hidden bg-[#14051f]">
                 <iframe
                   src="https://www.youtube-nocookie.com/embed/Xt72XhG9Gt0"
-                  title="OZOYO — vídeo no YouTube"
+                  title="OZOYO — set 01 no YouTube"
                   className="h-full w-full"
                   loading="lazy"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   referrerPolicy="strict-origin-when-cross-origin"
                   allowFullScreen
                   data-testid="iframe-youtube-featured"
+                />
+              </div>
+              <div className="aspect-video overflow-hidden bg-[#14051f]">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/hHdnrZygyYw"
+                  title="RAFA FREITAS PRESENTS: SOUND SESSIONS RADIO SHOW — EP.030 | GUEST OZOYO"
+                  className="h-full w-full"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                  data-testid="iframe-youtube-set-2"
                 />
               </div>
             </div>
